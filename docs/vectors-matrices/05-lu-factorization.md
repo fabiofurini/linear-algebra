@@ -89,12 +89,12 @@ title: "Factorization of matrices"
     \end{pmatrix}.
     $$
 
-    <strong>Step 1:</strong> Eliminate the entries below the first pivot \(a_{11} = 2\).
+    <strong>Step 1:</strong> Eliminate the entries below the first pivot \(a_{1,1} = 2\).
 
-    We need to eliminate \(a_{21} = 4\). The multiplier is:
+    We need to eliminate \(a_{2,1} = 4\). The multiplier is:
 
     $$
-    \ell_{21} = \frac{a_{21}}{a_{11}} = \frac{4}{2} = 2.
+    \ell_{2,1} = \frac{a_{2,1}}{a_{1,1}} = \frac{4}{2} = 2.
     $$
 
     We perform \(R_2 \leftarrow R_2 - 2R_1\):
@@ -107,10 +107,10 @@ title: "Factorization of matrices"
     \end{pmatrix}.
     $$
 
-    We need to eliminate \(a_{31} = -2\). The multiplier is:
+    We need to eliminate \(a_{3,1} = -2\). The multiplier is:
 
     $$
-    \ell_{31} = \frac{a_{31}}{a_{11}} = \frac{-2}{2} = -1.
+    \ell_{3,1} = \frac{a_{3,1}}{a_{1,1}} = \frac{-2}{2} = -1.
     $$
 
     We perform \(R_3 \leftarrow R_3 - (-1)R_1 = R_3 + R_1\):
@@ -128,7 +128,7 @@ title: "Factorization of matrices"
     We need to eliminate the entry in position \((3,2)\), which is currently 8. The multiplier is:
 
     $$
-    \ell_{32} = \frac{8}{-8} = -1.
+    \ell_{3,2} = \frac{8}{-8} = -1.
     $$
 
     We perform \(R_3 \leftarrow R_3 - (-1)R_2 = R_3 + R_2\):
@@ -154,8 +154,8 @@ title: "Factorization of matrices"
     \boldsymbol L = 
     \begin{pmatrix}
     1 & 0 & 0\\
-    \ell_{21} & 1 & 0\\
-    \ell_{31} & \ell_{32} & 1
+    \ell_{2,1} & 1 & 0\\
+    \ell_{3,1} & \ell_{3,2} & 1
     \end{pmatrix}
     =
     \begin{pmatrix}
@@ -216,22 +216,22 @@ title: "Factorization of matrices"
     In this case, Gaussian elimination never requires a row swap and the pivots are
 
     $$
-    u_{11} = \det(\boldsymbol A_{[1]}), \qquad u_{kk} = \frac{\det(\boldsymbol A_{[k]})}{\det(\boldsymbol A_{[k-1]})}, \quad k\in\{2,\dots,n\}.
+    u_{1,1} = \det(\boldsymbol A_{[1]}), \qquad u_{kk} = \frac{\det(\boldsymbol A_{[k]})}{\det(\boldsymbol A_{[k-1]})}, \quad k\in\{2,\dots,n\}.
     $$
 
 ??? dimostrazione "Proof"
 
-    (\(\Leftarrow\)) We perform Gaussian elimination without row swaps. A row addition \(R_i \leftarrow R_i - \ell_{ij}R_j\) with \(j<i\) does not change any leading principal minor: if \(k \ge i\), it acts on \(\boldsymbol A_{[k]}\) as a row addition; if \(k < i\), it does not modify \(\boldsymbol A_{[k]}\). Suppose that the first \(k-1\) steps have been performed. Then the leading principal submatrix of order \(k\) of the current matrix is upper triangular with diagonal entries \(u_{11},\dots,u_{kk}\), hence
+    (\(\Leftarrow\)) We perform Gaussian elimination without row swaps. A row addition \(R_i \leftarrow R_i - \ell_{ij}R_j\) with \(j<i\) does not change any leading principal minor: if \(k \ge i\), it acts on \(\boldsymbol A_{[k]}\) as a row addition; if \(k < i\), it does not modify \(\boldsymbol A_{[k]}\). Suppose that the first \(k-1\) steps have been performed. Then the leading principal submatrix of order \(k\) of the current matrix is upper triangular with diagonal entries \(u_{1,1},\dots,u_{kk}\), hence
 
     $$
-    \det(\boldsymbol A_{[k]}) = u_{11}\,u_{22}\cdots u_{kk}.
+    \det(\boldsymbol A_{[k]}) = u_{1,1}\,u_{2,2}\cdots u_{kk}.
     $$
 
     Since \(\det(\boldsymbol A_{[k]})\neq 0\), the pivot \(u_{kk} = \det(\boldsymbol A_{[k]})/\det(\boldsymbol A_{[k-1]})\) is nonzero and step \(k\) can be performed without a row swap.
 
-    (\(\Rightarrow\)) If \(\boldsymbol A = \boldsymbol L\boldsymbol U\), since \(\boldsymbol L\) is lower triangular and \(\boldsymbol U\) is upper triangular, the first \(k\) rows and columns of the product only involve the first \(k\) rows and columns of the factors: \(\boldsymbol A_{[k]} = \boldsymbol L_{[k]}\boldsymbol U_{[k]}\). Hence \(\det(\boldsymbol A_{[k]}) = 1\cdot u_{11}\cdots u_{kk}\). Since \(\det(\boldsymbol A) = u_{11}\cdots u_{nn} \neq 0\), all \(u_{ii}\) are nonzero, and so are all the leading principal minors. <span class="qed">□</span>
+    (\(\Rightarrow\)) If \(\boldsymbol A = \boldsymbol L\boldsymbol U\), since \(\boldsymbol L\) is lower triangular and \(\boldsymbol U\) is upper triangular, the first \(k\) rows and columns of the product only involve the first \(k\) rows and columns of the factors: \(\boldsymbol A_{[k]} = \boldsymbol L_{[k]}\boldsymbol U_{[k]}\). Hence \(\det(\boldsymbol A_{[k]}) = 1\cdot u_{1,1}\cdots u_{kk}\). Since \(\det(\boldsymbol A) = u_{1,1}\cdots u_{nn} \neq 0\), all \(u_{ii}\) are nonzero, and so are all the leading principal minors. <span class="qed">□</span>
 
-- For the matrix of Example [Example 1](#box-ex_lu-3x3-1), we have \(\det(\boldsymbol A_{[1]}) = 2\), \(\det(\boldsymbol A_{[2]}) = 2\cdot(-6) - 1\cdot 4 = -16\) and \(\det(\boldsymbol A_{[3]}) = \det(\boldsymbol A) = -16\), which give the pivots \(u_{11} = 2\), \(u_{22} = -16/2 = -8\) and \(u_{33} = -16/(-16) = 1\).
+- For the matrix of Example [Example 1](#box-ex_lu-3x3-1), we have \(\det(\boldsymbol A_{[1]}) = 2\), \(\det(\boldsymbol A_{[2]}) = 2\cdot(-6) - 1\cdot 4 = -16\) and \(\det(\boldsymbol A_{[3]}) = \det(\boldsymbol A) = -16\), which give the pivots \(u_{1,1} = 2\), \(u_{2,2} = -16/2 = -8\) and \(u_{3,3} = -16/(-16) = 1\).
 
 - If some leading principal minor is zero, a row swap is needed and we must compute a PLU factorization (with \(\boldsymbol P\neq\boldsymbol I\)). This happens in the next examples.
 
@@ -249,7 +249,7 @@ title: "Factorization of matrices"
     \end{pmatrix}.
     $$
 
-    Since \(a_{11} = 0\), we cannot use it as a pivot. We need to swap rows 1 and 2.
+    Since \(a_{1,1} = 0\), we cannot use it as a pivot. We need to swap rows 1 and 2.
 
     Let
 
@@ -324,7 +324,7 @@ title: "Factorization of matrices"
 
     Note that \(\det(\boldsymbol A_{[2]}) = 2\cdot 2 - 1\cdot 4 = 0\): a row swap will be needed.
 
-    <strong>Step 1:</strong> Eliminate the entries below the first pivot \(a_{11} = 2\). The multipliers are \(\ell_{21} = \frac{4}{2} = 2\) and \(\ell_{31} = \frac{-2}{2} = -1\):
+    <strong>Step 1:</strong> Eliminate the entries below the first pivot \(a_{1,1} = 2\). The multipliers are \(\ell_{2,1} = \frac{4}{2} = 2\) and \(\ell_{3,1} = \frac{-2}{2} = -1\):
 
     \begin{align*}
     &\left(
@@ -355,7 +355,7 @@ title: "Factorization of matrices"
     \right) \hspace{1em} \text{(} R_2 \leftrightarrow R_3 \text{)}
     \end{align*}
 
-    The multipliers already computed for rows 2 and 3 are swapped as well: now \(\ell_{21} = -1\) and \(\ell_{31} = 2\). The entry below the new pivot \(4\) is already zero, so \(\ell_{32} = 0\), and the elimination is complete:
+    The multipliers already computed for rows 2 and 3 are swapped as well: now \(\ell_{2,1} = -1\) and \(\ell_{3,1} = 2\). The entry below the new pivot \(4\) is already zero, so \(\ell_{3,2} = 0\), and the elimination is complete:
 
     $$
     \boldsymbol U=
@@ -434,7 +434,7 @@ title: "Factorization of matrices"
     = \boldsymbol P\boldsymbol A.
     \end{align*}
 
-- Without swapping the multipliers in Step 2 we would get the wrong matrix \(\widetilde{\boldsymbol L}\) with \(\tilde\ell_{21}=2\) and \(\tilde\ell_{31}=-1\), and \(\widetilde{\boldsymbol L}\boldsymbol U \neq \boldsymbol P\boldsymbol A\) (its second row would be \((4,\,6,\,4)\)).
+- Without swapping the multipliers in Step 2 we would get the wrong matrix \(\widetilde{\boldsymbol L}\) with \(\tilde\ell_{2,1}=2\) and \(\tilde\ell_{3,1}=-1\), and \(\widetilde{\boldsymbol L}\boldsymbol U \neq \boldsymbol P\boldsymbol A\) (its second row would be \((4,\,6,\,4)\)).
 
 !!! interattivo "Try it in the lab"
 

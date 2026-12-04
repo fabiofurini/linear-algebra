@@ -157,7 +157,7 @@ title: "Inversion of matrices"
 
 ??? soluzione "Solution"
 
-    Since \(a_{11}=0\), we start with a row swap. Later, we swap rows 2 and 3 to get a pivot equal to \(1\) (and avoid fractions):
+    Since \(a_{1,1}=0\), we start with a row swap. Later, we swap rows 2 and 3 to get a pivot equal to \(1\) (and avoid fractions):
 
     \begin{align*}
     &\left(
@@ -462,15 +462,15 @@ title: "Inversion of matrices"
     Laplace expansion along the first row: \(\det(\boldsymbol A) = 2\cdot(1-0) - 0 + 1\cdot(3-0) = 5\neq 0\). The cofactors \(C_{ij} = (-1)^{i+j}\det(\boldsymbol A_{ij})\) are:
 
     \begin{align*}
-    C_{11} &= +\det\begin{pmatrix} 1 & 0\\ 3 & 1\end{pmatrix} = 1, &
-    C_{12} &= -\det\begin{pmatrix} 1 & 0\\ 0 & 1\end{pmatrix} = -1, &
-    C_{13} &= +\det\begin{pmatrix} 1 & 1\\ 0 & 3\end{pmatrix} = 3,\\[1ex]
-    C_{21} &= -\det\begin{pmatrix} 0 & 1\\ 3 & 1\end{pmatrix} = 3, &
-    C_{22} &= +\det\begin{pmatrix} 2 & 1\\ 0 & 1\end{pmatrix} = 2, &
-    C_{23} &= -\det\begin{pmatrix} 2 & 0\\ 0 & 3\end{pmatrix} = -6,\\[1ex]
-    C_{31} &= +\det\begin{pmatrix} 0 & 1\\ 1 & 0\end{pmatrix} = -1, &
-    C_{32} &= -\det\begin{pmatrix} 2 & 1\\ 1 & 0\end{pmatrix} = 1, &
-    C_{33} &= +\det\begin{pmatrix} 2 & 0\\ 1 & 1\end{pmatrix} = 2.
+    C_{1,1} &= +\det\begin{pmatrix} 1 & 0\\ 3 & 1\end{pmatrix} = 1, &
+    C_{1,2} &= -\det\begin{pmatrix} 1 & 0\\ 0 & 1\end{pmatrix} = -1, &
+    C_{1,3} &= +\det\begin{pmatrix} 1 & 1\\ 0 & 3\end{pmatrix} = 3,\\[1ex]
+    C_{2,1} &= -\det\begin{pmatrix} 0 & 1\\ 3 & 1\end{pmatrix} = 3, &
+    C_{2,2} &= +\det\begin{pmatrix} 2 & 1\\ 0 & 1\end{pmatrix} = 2, &
+    C_{2,3} &= -\det\begin{pmatrix} 2 & 0\\ 0 & 3\end{pmatrix} = -6,\\[1ex]
+    C_{3,1} &= +\det\begin{pmatrix} 0 & 1\\ 1 & 0\end{pmatrix} = -1, &
+    C_{3,2} &= -\det\begin{pmatrix} 2 & 1\\ 1 & 0\end{pmatrix} = 1, &
+    C_{3,3} &= +\det\begin{pmatrix} 2 & 0\\ 1 & 1\end{pmatrix} = 2.
     \end{align*}
 
     The adjugate matrix is the transpose of the cofactor matrix:

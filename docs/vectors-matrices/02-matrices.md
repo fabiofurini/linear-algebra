@@ -51,8 +51,8 @@ $$
 \qquad
 \boldsymbol{A}=
 \begin{pmatrix}
-a_{11} & a_{12} & \cdots  & a_{1n}\\
-a_{21} & a_{22} & \cdots  & a_{2n}\\
+a_{1,1} & a_{1,2} & \cdots  & a_{1n}\\
+a_{2,1} & a_{2,2} & \cdots  & a_{2n}\\
 \vdots & \vdots & \ddots  & \vdots \\
 a_{m1} & a_{m2} & \cdots  & a_{mn}
 \end{pmatrix}.
@@ -77,7 +77,7 @@ $$
     \in \R^{2 \times 3}
     $$
 
-    is a matrix with \(m=2\) rows and \(n=3\) columns, where \(a_{11} = 1\), \(a_{12} = 2\), \(a_{13} = 3\), \(a_{21} = 4\), \(a_{22} = 5\), and \(a_{23} = 6\).
+    is a matrix with \(m=2\) rows and \(n=3\) columns, where \(a_{1,1} = 1\), \(a_{1,2} = 2\), \(a_{1,3} = 3\), \(a_{2,1} = 4\), \(a_{2,2} = 5\), and \(a_{2,3} = 6\).
 
 <a id="box-defTransposeMatrix-3"></a>
 
@@ -88,8 +88,8 @@ $$
     \begin{equation}
     \boldsymbol A'=
     \begin{pmatrix}
-    a_{11} & a_{21} & \cdots  & a_{m1}\\
-    a_{12} & a_{22} & \cdots  & a_{m2}\\
+    a_{1,1} & a_{2,1} & \cdots  & a_{m1}\\
+    a_{1,2} & a_{2,2} & \cdots  & a_{m2}\\
     \vdots & \vdots & \ddots  & \vdots \\
     a_{1n} & a_{2n} & \cdots  & a_{mn}
     \end{pmatrix}
@@ -169,10 +169,10 @@ $$
     \end{pmatrix}\in\R^{4\times 4}.
     $$
 
-    For \(i=2\) and \(j=3\), the minor matrix \(\boldsymbol A_{23}\in\R^{3\times 3}\) is obtained by deleting row \(2\) and column \(3\):
+    For \(i=2\) and \(j=3\), the minor matrix \(\boldsymbol A_{2,3}\in\R^{3\times 3}\) is obtained by deleting row \(2\) and column \(3\):
 
     $$
-    \boldsymbol A_{23}=
+    \boldsymbol A_{2,3}=
     \begin{pmatrix}
     1 & -2 & 5\\
     2 & 0 & 6\\
@@ -189,8 +189,8 @@ $$
     $$
     \underbrace{
     \begin{pmatrix}
-    a_{11} & a_{12} & \cdots & a_{1n}\\
-    a_{21} & a_{22} & \cdots & a_{2n}\\
+    a_{1,1} & a_{1,2} & \cdots & a_{1n}\\
+    a_{2,1} & a_{2,2} & \cdots & a_{2n}\\
     \vdots & \vdots & \ddots & \vdots\\
     a_{m1} & a_{m2} & \cdots & a_{mn}
     \end{pmatrix}
@@ -198,8 +198,8 @@ $$
     \quad \text{and} \quad
     \underbrace{
     \begin{pmatrix}
-    b_{11} & b_{12} & \cdots & b_{1n}\\
-    b_{21} & b_{22} & \cdots & b_{2n}\\
+    b_{1,1} & b_{1,2} & \cdots & b_{1n}\\
+    b_{2,1} & b_{2,2} & \cdots & b_{2n}\\
     \vdots & \vdots & \ddots & \vdots\\
     b_{m1} & b_{m2} & \cdots & b_{mn}
     \end{pmatrix}
@@ -211,8 +211,8 @@ $$
     \begin{equation}
     {\boldsymbol A} + {\boldsymbol B} =
     \begin{pmatrix}
-    a_{11}+b_{11} & a_{12}+b_{12} & \cdots & a_{1n}+b_{1n}\\
-    a_{21}+b_{21} & a_{22}+b_{22} & \cdots & a_{2n}+b_{2n}\\
+    a_{1,1}+b_{1,1} & a_{1,2}+b_{1,2} & \cdots & a_{1n}+b_{1n}\\
+    a_{2,1}+b_{2,1} & a_{2,2}+b_{2,2} & \cdots & a_{2n}+b_{2n}\\
     \vdots & \vdots & \ddots & \vdots\\
     a_{m1}+b_{m1} & a_{m2}+b_{m2} & \cdots & a_{mn}+b_{mn}
     \end{pmatrix}
@@ -225,8 +225,8 @@ $$
     $$
     \underbrace{
     \begin{pmatrix}
-    a_{11} & a_{12} & \cdots & a_{1n}\\
-    a_{21} & a_{22} & \cdots & a_{2n}\\
+    a_{1,1} & a_{1,2} & \cdots & a_{1n}\\
+    a_{2,1} & a_{2,2} & \cdots & a_{2n}\\
     \vdots & \vdots & \ddots & \vdots\\
     a_{m1} & a_{m2} & \cdots & a_{mn}
     \end{pmatrix}
@@ -238,8 +238,8 @@ $$
     \begin{equation}
     \lambda \boldsymbol A =
     \begin{pmatrix}
-    \lambda a_{11} & \lambda a_{12} & \cdots & \lambda a_{1n}\\
-    \lambda a_{21} & \lambda a_{22} & \cdots & \lambda a_{2n}\\
+    \lambda a_{1,1} & \lambda a_{1,2} & \cdots & \lambda a_{1n}\\
+    \lambda a_{2,1} & \lambda a_{2,2} & \cdots & \lambda a_{2n}\\
     \vdots & \vdots & \ddots & \vdots\\
     \lambda a_{m1} & \lambda a_{m2} & \cdots & \lambda a_{mn}
     \end{pmatrix}
@@ -362,8 +362,8 @@ $$
     $$
     \underbrace{
     \begin{pmatrix}
-    a_{11} & a_{12} & \cdots  & a_{1n}\\
-    a_{21} & a_{22} & \cdots  & a_{2n}\\
+    a_{1,1} & a_{1,2} & \cdots  & a_{1n}\\
+    a_{2,1} & a_{2,2} & \cdots  & a_{2n}\\
     \vdots & \vdots & \ddots  & \vdots \\
     a_{m1} & a_{m2} & \cdots  & a_{mn}
     \end{pmatrix}
@@ -371,8 +371,8 @@ $$
     \quad \text{and} \quad 
     \underbrace{
     \begin{pmatrix}
-    b_{11} & b_{12} & \cdots  & b_{1p}\\
-    b_{21} & b_{22} & \cdots  & b_{2p}\\
+    b_{1,1} & b_{1,2} & \cdots  & b_{1p}\\
+    b_{2,1} & b_{2,2} & \cdots  & b_{2p}\\
     \vdots & \vdots & \ddots  & \vdots \\
     b_{n1} & b_{n2} & \cdots  & b_{np}
     \end{pmatrix}
@@ -602,8 +602,8 @@ $$
     \begin{equation}
     \boldsymbol A=
     \begin{pmatrix}
-    a_{11} & a_{12} & \cdots & a_{1n}\\
-    a_{21} & a_{22} & \cdots & a_{2n}\\
+    a_{1,1} & a_{1,2} & \cdots & a_{1n}\\
+    a_{2,1} & a_{2,2} & \cdots & a_{2n}\\
     \vdots & \vdots & \ddots & \vdots\\
     a_{n1} & a_{n2} & \cdots & a_{nn}
     \end{pmatrix}.
@@ -685,8 +685,8 @@ $$
     \begin{equation}
     \boldsymbol D=
     \begin{pmatrix}
-    d_{11} & 0      & \cdots & 0\\
-    0      & d_{22} & \cdots & 0\\
+    d_{1,1} & 0      & \cdots & 0\\
+    0      & d_{2,2} & \cdots & 0\\
     \vdots & \vdots & \ddots & \vdots\\
     0      & 0      & \cdots & d_{nn}
     \end{pmatrix}.
@@ -725,8 +725,8 @@ $$
     \begin{equation}
     \boldsymbol Q=
     \begin{pmatrix}
-    q_{11} & q_{12} & \cdots & q_{1n}\\
-    q_{12} & q_{22} & \cdots & q_{2n}\\
+    q_{1,1} & q_{1,2} & \cdots & q_{1n}\\
+    q_{1,2} & q_{2,2} & \cdots & q_{2n}\\
     \vdots & \vdots & \ddots & \vdots\\
     q_{1n} & q_{2n} & \cdots & q_{nn}
     \end{pmatrix}.
@@ -753,8 +753,8 @@ $$
     \begin{equation}
     \boldsymbol U=
     \begin{pmatrix}
-    u_{11} & u_{12} & \cdots & u_{1n}\\
-    0      & u_{22} & \cdots & u_{2n}\\
+    u_{1,1} & u_{1,2} & \cdots & u_{1n}\\
+    0      & u_{2,2} & \cdots & u_{2n}\\
     \vdots & \vdots & \ddots & \vdots\\
     0      & 0      & \cdots & u_{nn}
     \end{pmatrix}.
@@ -793,8 +793,8 @@ $$
     \begin{equation}
     \boldsymbol L=
     \begin{pmatrix}
-    \ell_{11} & 0        & \cdots & 0\\
-    \ell_{21} & \ell_{22}& \cdots & 0\\
+    \ell_{1,1} & 0        & \cdots & 0\\
+    \ell_{2,1} & \ell_{2,2}& \cdots & 0\\
     \vdots    & \vdots   & \ddots & \vdots\\
     \ell_{n1} & \ell_{n2}& \cdots & \ell_{nn}
     \end{pmatrix}.
@@ -1218,13 +1218,13 @@ $$
     $$
     \det(\boldsymbol A)
     =
-    2\,C_{12}+1\,C_{22}+0\cdot C_{32}.
+    2\,C_{1,2}+1\,C_{2,2}+0\cdot C_{3,2}.
     $$
 
     Compute the cofactors:
 
     $$
-    C_{12}=(-1)^{1+2}\det
+    C_{1,2}=(-1)^{1+2}\det
     \begin{pmatrix}
     -1 & 3\\
     2 & -1
@@ -1236,7 +1236,7 @@ $$
     $$
 
     $$
-    C_{22}=(-1)^{2+2}\det
+    C_{2,2}=(-1)^{2+2}\det
     \begin{pmatrix}
     -2 & -3\\
     2 & -1

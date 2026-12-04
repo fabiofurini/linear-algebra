@@ -620,8 +620,8 @@ window.QUIZ_GEN = window.QUIZ_GEN || {};
         return out(
           L2(l, "Come si classifica la matrice simmetrica $\\boldsymbol Q = " + pm(Q) + "$ in base al segno della forma quadratica $\\boldsymbol x'\\boldsymbol Q\\,\\boldsymbol x$?", "How is the symmetric matrix $\\boldsymbol Q = " + pm(Q) + "$ classified according to the sign of the quadratic form $\\boldsymbol x'\\boldsymbol Q\\,\\boldsymbol x$?"),
           keys, function (x) { return lab(x, l); },
-          L2(l, "$\\Delta_1 = " + a + "$, $\\Delta_2 = \\det(\\boldsymbol Q) = " + D2 + "$" + (D2 === 0 ? "; con $\\Delta_2 = 0$ servono tutti i minori principali: $q_{11} = " + a + "$, $q_{22} = " + c + "$" : "") + ". Quindi $\\boldsymbol Q$ è " + lab(cat, l) + " (criterio di Sylvester; equivalentemente, dal segno degli autovalori).",
-            "$\\Delta_1 = " + a + "$, $\\Delta_2 = \\det(\\boldsymbol Q) = " + D2 + "$" + (D2 === 0 ? "; with $\\Delta_2 = 0$ all principal minors are needed: $q_{11} = " + a + "$, $q_{22} = " + c + "$" : "") + ". Hence $\\boldsymbol Q$ is " + lab(cat, l) + " (Sylvester's criterion; equivalently, by the signs of the eigenvalues)."),
+          L2(l, "$\\Delta_1 = " + a + "$, $\\Delta_2 = \\det(\\boldsymbol Q) = " + D2 + "$" + (D2 === 0 ? "; con $\\Delta_2 = 0$ servono tutti i minori principali: $q_{1,1} = " + a + "$, $q_{2,2} = " + c + "$" : "") + ". Quindi $\\boldsymbol Q$ è " + lab(cat, l) + " (criterio di Sylvester; equivalentemente, dal segno degli autovalori).",
+            "$\\Delta_1 = " + a + "$, $\\Delta_2 = \\det(\\boldsymbol Q) = " + D2 + "$" + (D2 === 0 ? "; with $\\Delta_2 = 0$ all principal minors are needed: $q_{1,1} = " + a + "$, $q_{2,2} = " + c + "$" : "") + ". Hence $\\boldsymbol Q$ is " + lab(cat, l) + " (Sylvester's criterion; equivalently, by the signs of the eigenvalues)."),
           { Q: Q, chiavi: keys }, corr);
       });
     }
@@ -745,8 +745,8 @@ window.QUIZ_GEN = window.QUIZ_GEN || {};
           L2(l, "Calcolare la fattorizzazione $\\boldsymbol A = \\boldsymbol L\\boldsymbol U$ di $\\boldsymbol A = " + pm(A) + "$ con l'eliminazione di Gauss senza scambi di righe ($\\boldsymbol L$ triangolare inferiore con diagonale di uni, $\\boldsymbol U$ triangolare superiore). Quale è la matrice $\\boldsymbol L$?",
             "Compute the factorization $\\boldsymbol A = \\boldsymbol L\\boldsymbol U$ of $\\boldsymbol A = " + pm(A) + "$ by Gaussian elimination without row swaps ($\\boldsymbol L$ lower triangular with ones on the diagonal, $\\boldsymbol U$ upper triangular). Which is the matrix $\\boldsymbol L$?"),
           vals, function (m) { return M$("\\boldsymbol L = " + pm(m)); },
-          L2(l, "I moltiplicatori del passo $R_i \\leftarrow R_i - \\ell_{ij} R_j$ vanno in posizione $(i,j)$ di $\\boldsymbol L$, con il loro segno; $\\ell_{32}$ si calcola sulla matrice già aggiornata dal primo passo. Si ottiene $\\boldsymbol U = " + pm(U) + "$ e $\\boldsymbol L\\boldsymbol U = \\boldsymbol A$.",
-            "The multipliers of the steps $R_i \\leftarrow R_i - \\ell_{ij} R_j$ go in position $(i,j)$ of $\\boldsymbol L$, with their sign; $\\ell_{32}$ is computed on the matrix already updated by the first step. We get $\\boldsymbol U = " + pm(U) + "$ and $\\boldsymbol L\\boldsymbol U = \\boldsymbol A$."),
+          L2(l, "I moltiplicatori del passo $R_i \\leftarrow R_i - \\ell_{ij} R_j$ vanno in posizione $(i,j)$ di $\\boldsymbol L$, con il loro segno; $\\ell_{3,2}$ si calcola sulla matrice già aggiornata dal primo passo. Si ottiene $\\boldsymbol U = " + pm(U) + "$ e $\\boldsymbol L\\boldsymbol U = \\boldsymbol A$.",
+            "The multipliers of the steps $R_i \\leftarrow R_i - \\ell_{ij} R_j$ go in position $(i,j)$ of $\\boldsymbol L$, with their sign; $\\ell_{3,2}$ is computed on the matrix already updated by the first step. We get $\\boldsymbol U = " + pm(U) + "$ and $\\boldsymbol L\\boldsymbol U = \\boldsymbol A$."),
           { A: A });
       });
     }
@@ -817,8 +817,8 @@ window.QUIZ_GEN = window.QUIZ_GEN || {};
           L2(l, "Calcolare i minori principali di guida $\\Delta_1, \\Delta_2, \\Delta_3$ ($\\Delta_k$: determinante delle prime $k$ righe e colonne) della matrice simmetrica $\\boldsymbol Q = " + pm(Q) + "$ e classificarla con il criterio di Sylvester.",
             "Compute the leading principal minors $\\Delta_1, \\Delta_2, \\Delta_3$ ($\\Delta_k$: determinant of the first $k$ rows and columns) of the symmetric matrix $\\boldsymbol Q = " + pm(Q) + "$ and classify it with Sylvester's criterion."),
           vals, function (v) { return "$(\\Delta_1, \\Delta_2, \\Delta_3) = (" + v.minori.join(",\\, ") + ")$: " + lab(v.esito, l); },
-          L2(l, "$\\Delta_1 = q_{11} = " + D1 + "$, $\\Delta_2 = q_{11}q_{22} - q_{12}^2 = " + D2 + "$, $\\Delta_3 = \\det(\\boldsymbol Q) = " + D3 + "$ (minori di testa: prime $k$ righe e colonne). Quindi $\\boldsymbol Q$ è " + lab(cat, l) + ".",
-            "$\\Delta_1 = q_{11} = " + D1 + "$, $\\Delta_2 = q_{11}q_{22} - q_{12}^2 = " + D2 + "$, $\\Delta_3 = \\det(\\boldsymbol Q) = " + D3 + "$ (leading minors: first $k$ rows and columns). Hence $\\boldsymbol Q$ is " + lab(cat, l) + "."),
+          L2(l, "$\\Delta_1 = q_{1,1} = " + D1 + "$, $\\Delta_2 = q_{1,1}q_{2,2} - q_{1,2}^2 = " + D2 + "$, $\\Delta_3 = \\det(\\boldsymbol Q) = " + D3 + "$ (minori di testa: prime $k$ righe e colonne). Quindi $\\boldsymbol Q$ è " + lab(cat, l) + ".",
+            "$\\Delta_1 = q_{1,1} = " + D1 + "$, $\\Delta_2 = q_{1,1}q_{2,2} - q_{1,2}^2 = " + D2 + "$, $\\Delta_3 = \\det(\\boldsymbol Q) = " + D3 + "$ (leading minors: first $k$ rows and columns). Hence $\\boldsymbol Q$ is " + lab(cat, l) + "."),
           { Q: Q });
       });
     }
@@ -946,8 +946,8 @@ window.QUIZ_GEN = window.QUIZ_GEN || {};
           L2(l, "Si calcola la fattorizzazione $\\boldsymbol P\\boldsymbol A = \\boldsymbol L\\boldsymbol U$ di $\\boldsymbol A = " + pm(A) + "$ con l'eliminazione di Gauss ($\\boldsymbol P$ di permutazione, $\\boldsymbol L$ triangolare inferiore con diagonale di uni, $\\boldsymbol U$ triangolare superiore), scambiando due righe solo quando il pivot è nullo; risulta $\\boldsymbol P = " + pm(P) + "$. Quali sono $\\boldsymbol L$ e $\\det(\\boldsymbol A)$?",
             "The factorization $\\boldsymbol P\\boldsymbol A = \\boldsymbol L\\boldsymbol U$ of $\\boldsymbol A = " + pm(A) + "$ is computed by Gaussian elimination ($\\boldsymbol P$ a permutation matrix, $\\boldsymbol L$ lower triangular with ones on the diagonal, $\\boldsymbol U$ upper triangular), swapping two rows only when the pivot is zero; it turns out that $\\boldsymbol P = " + pm(P) + "$. What are $\\boldsymbol L$ and $\\det(\\boldsymbol A)$?"),
           vals, function (o) { return "$\\boldsymbol L = " + pm(o.L) + "$, $\\det(\\boldsymbol A) = " + o.det + "$"; },
-          L2(l, "Primo passo: $\\ell_{21} = " + l21 + "$, $\\ell_{31} = " + l31 + "$; la posizione $(2,2)$ diventa nulla e si scambiano $R_2 \\leftrightarrow R_3$, scambiando anche i moltiplicatori già calcolati; poi $\\ell_{32} = 0$. Si ottiene $\\boldsymbol U = " + pm(U) + "$ e, con $s = 1$ scambio, $\\det(\\boldsymbol A) = (-1)^1 \\prod_i u_{ii} = " + D + "$.",
-            "First step: $\\ell_{21} = " + l21 + "$, $\\ell_{31} = " + l31 + "$; position $(2,2)$ becomes zero and $R_2 \\leftrightarrow R_3$ is performed, swapping also the multipliers already computed; then $\\ell_{32} = 0$. We get $\\boldsymbol U = " + pm(U) + "$ and, with $s = 1$ swap, $\\det(\\boldsymbol A) = (-1)^1 \\prod_i u_{ii} = " + D + "$."),
+          L2(l, "Primo passo: $\\ell_{2,1} = " + l21 + "$, $\\ell_{3,1} = " + l31 + "$; la posizione $(2,2)$ diventa nulla e si scambiano $R_2 \\leftrightarrow R_3$, scambiando anche i moltiplicatori già calcolati; poi $\\ell_{3,2} = 0$. Si ottiene $\\boldsymbol U = " + pm(U) + "$ e, con $s = 1$ scambio, $\\det(\\boldsymbol A) = (-1)^1 \\prod_i u_{ii} = " + D + "$.",
+            "First step: $\\ell_{2,1} = " + l21 + "$, $\\ell_{3,1} = " + l31 + "$; position $(2,2)$ becomes zero and $R_2 \\leftrightarrow R_3$ is performed, swapping also the multipliers already computed; then $\\ell_{3,2} = 0$. We get $\\boldsymbol U = " + pm(U) + "$ and, with $s = 1$ swap, $\\det(\\boldsymbol A) = (-1)^1 \\prod_i u_{ii} = " + D + "$."),
           { A: A, P: P });
       });
     }
@@ -1033,8 +1033,8 @@ window.QUIZ_GEN = window.QUIZ_GEN || {};
           L2(l, "Sia $\\boldsymbol A = " + pm(A) + "$ e sia $R_i$ la riga $i$. Si esegue il primo passo dell'eliminazione di Gauss con pivoting parziale: si porta in posizione $(1,1)$, con uno scambio di righe, l'elemento della prima colonna di valore assoluto massimo, poi si annullano gli elementi sotto di esso. Quale matrice si ottiene?",
             "Let $\\boldsymbol A = " + pm(A) + "$ and let $R_i$ be row $i$. The first step of Gaussian elimination with partial pivoting is performed: the entry of the first column with the largest absolute value is brought to position $(1,1)$ by a row swap, then the entries below it are cancelled. Which matrix is obtained?"),
           vals, function (M) { return M$(pm(M)); },
-          L2(l, "Il valore assoluto massimo nella prima colonna è $|" + p + "|$, in riga $" + (i + 1) + "$: si scambia $R_1 \\leftrightarrow R_" + (i + 1) + "$, poi $R_k \\leftarrow R_k - \\frac{a_{k1}}{a_{11}} R_1$ per $k = 2, 3$ (con il pivot $" + p + "$). Si ottiene $" + pm(c) + "$. Senza scambio si userebbe il pivot $" + col[0] + "$; con il segno sbagliato del moltiplicatore la prima colonna non si annulla.",
-            "The largest absolute value in the first column is $|" + p + "|$, in row $" + (i + 1) + "$: swap $R_1 \\leftrightarrow R_" + (i + 1) + "$, then $R_k \\leftarrow R_k - \\frac{a_{k1}}{a_{11}} R_1$ for $k = 2, 3$ (with pivot $" + p + "$). We get $" + pm(c) + "$. Without the swap the pivot would be $" + col[0] + "$; with the wrong sign of the multiplier the first column is not cancelled."),
+          L2(l, "Il valore assoluto massimo nella prima colonna è $|" + p + "|$, in riga $" + (i + 1) + "$: si scambia $R_1 \\leftrightarrow R_" + (i + 1) + "$, poi $R_k \\leftarrow R_k - \\frac{a_{k1}}{a_{1,1}} R_1$ per $k = 2, 3$ (con il pivot $" + p + "$). Si ottiene $" + pm(c) + "$. Senza scambio si userebbe il pivot $" + col[0] + "$; con il segno sbagliato del moltiplicatore la prima colonna non si annulla.",
+            "The largest absolute value in the first column is $|" + p + "|$, in row $" + (i + 1) + "$: swap $R_1 \\leftrightarrow R_" + (i + 1) + "$, then $R_k \\leftarrow R_k - \\frac{a_{k1}}{a_{1,1}} R_1$ for $k = 2, 3$ (with pivot $" + p + "$). We get $" + pm(c) + "$. Without the swap the pivot would be $" + col[0] + "$; with the wrong sign of the multiplier the first column is not cancelled."),
           { A: A });
       });
     }
@@ -1088,8 +1088,8 @@ window.QUIZ_GEN = window.QUIZ_GEN || {};
           L2(l, "Calcolare $\\det(\\boldsymbol A)$ per $\\boldsymbol A = " + pm(A) + "$ con lo sviluppo di Laplace lungo la prima riga (cofattore di $a_{ij}$: $(-1)^{i+j}$ per il determinante della sottomatrice senza riga $i$ e colonna $j$).",
             "Compute $\\det(\\boldsymbol A)$ for $\\boldsymbol A = " + pm(A) + "$ by Laplace expansion along the first row (cofactor of $a_{ij}$: $(-1)^{i+j}$ times the determinant of the submatrix without row $i$ and column $j$)."),
           vals, function (x) { return M$(tex(x)); },
-          L2(l, "Solo $a_{11} = " + a + "$ e $a_{12} = " + b + "$ sono non nulli: $\\det(\\boldsymbol A) = a_{11}\\det(\\boldsymbol A_{11}) - a_{12}\\det(\\boldsymbol A_{12}) = " + a + "\\cdot " + par(M11) + " - " + par(b) + "\\cdot " + par(M12) + " = " + D + "$. Il segno del cofattore $(1,2)$ è $(-1)^{1+2} = -1$: dimenticarlo dà $" + vals[1] + "$.",
-            "Only $a_{11} = " + a + "$ and $a_{12} = " + b + "$ are nonzero: $\\det(\\boldsymbol A) = a_{11}\\det(\\boldsymbol A_{11}) - a_{12}\\det(\\boldsymbol A_{12}) = " + a + "\\cdot " + par(M11) + " - " + par(b) + "\\cdot " + par(M12) + " = " + D + "$. The sign of the $(1,2)$ cofactor is $(-1)^{1+2} = -1$: forgetting it gives $" + vals[1] + "$."),
+          L2(l, "Solo $a_{1,1} = " + a + "$ e $a_{1,2} = " + b + "$ sono non nulli: $\\det(\\boldsymbol A) = a_{1,1}\\det(\\boldsymbol A_{1,1}) - a_{1,2}\\det(\\boldsymbol A_{1,2}) = " + a + "\\cdot " + par(M11) + " - " + par(b) + "\\cdot " + par(M12) + " = " + D + "$. Il segno del cofattore $(1,2)$ è $(-1)^{1+2} = -1$: dimenticarlo dà $" + vals[1] + "$.",
+            "Only $a_{1,1} = " + a + "$ and $a_{1,2} = " + b + "$ are nonzero: $\\det(\\boldsymbol A) = a_{1,1}\\det(\\boldsymbol A_{1,1}) - a_{1,2}\\det(\\boldsymbol A_{1,2}) = " + a + "\\cdot " + par(M11) + " - " + par(b) + "\\cdot " + par(M12) + " = " + D + "$. The sign of the $(1,2)$ cofactor is $(-1)^{1+2} = -1$: forgetting it gives $" + vals[1] + "$."),
           { A: A });
       });
     }

@@ -424,7 +424,7 @@ title: "Eigenvalues and eigenvectors"
 
         All are $\ge 0$: $\boldsymbol Q_a$ is <strong>positive semidefinite</strong>. Indeed $\boldsymbol x'\boldsymbol Q_a\boldsymbol x=2(x_1-x_2)^2+x_3^2\ge 0$, and the eigenvalues are $0,1,4$.
 
-    - **b)** The leading principal minors are $\Delta_1=1$, $\Delta_2=1-1=0$, $\Delta_3=\det(\boldsymbol Q_b)=-1\cdot 0=0$: they are all $\ge 0$, but this is <strong>not</strong> enough. The principal minor of order 1 given by the entry $q_{33}=-1$ is negative, hence $\boldsymbol Q_b$ is <strong>not</strong> positive semidefinite: for $\boldsymbol x=(0,0,1)'$ we have $\boldsymbol x'\boldsymbol Q_b\boldsymbol x=-1<0$. Since for $\boldsymbol x=(1,0,0)'$ we have $\boldsymbol x'\boldsymbol Q_b\boldsymbol x=1>0$, the matrix is <strong>indefinite</strong> (its eigenvalues are $2,0,-1$).
+    - **b)** The leading principal minors are $\Delta_1=1$, $\Delta_2=1-1=0$, $\Delta_3=\det(\boldsymbol Q_b)=-1\cdot 0=0$: they are all $\ge 0$, but this is <strong>not</strong> enough. The principal minor of order 1 given by the entry $q_{3,3}=-1$ is negative, hence $\boldsymbol Q_b$ is <strong>not</strong> positive semidefinite: for $\boldsymbol x=(0,0,1)'$ we have $\boldsymbol x'\boldsymbol Q_b\boldsymbol x=-1<0$. Since for $\boldsymbol x=(1,0,0)'$ we have $\boldsymbol x'\boldsymbol Q_b\boldsymbol x=1>0$, the matrix is <strong>indefinite</strong> (its eigenvalues are $2,0,-1$).
 
 <a id="box-exe_eig_parametric-10"></a>
 

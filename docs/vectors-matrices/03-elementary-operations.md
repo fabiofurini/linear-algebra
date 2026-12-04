@@ -651,7 +651,7 @@ title: "Matrix operations"
     \end{pmatrix}.
     $$
 
-    We cannot use \(a_{11} = 0\) as the first pivot. We need to swap row 1 with a row that has a nonzero element in the first column.
+    We cannot use \(a_{1,1} = 0\) as the first pivot. We need to swap row 1 with a row that has a nonzero element in the first column.
 
     We swap rows 1 and 2 (i.e., \(R_1 \leftrightarrow R_2\)):
 
@@ -663,7 +663,7 @@ title: "Matrix operations"
     \end{pmatrix}.
     $$
 
-    Now \(a_{11} = 1 \neq 0\) and we can proceed with the elimination:
+    Now \(a_{1,1} = 1 \neq 0\) and we can proceed with the elimination:
 
     $$
     R_3 \leftarrow R_3 - 2R_1:
@@ -675,7 +675,7 @@ title: "Matrix operations"
     \end{pmatrix}.
     $$
 
-    Now we use \(a_{22} = 2\) as the second pivot:
+    Now we use \(a_{2,2} = 2\) as the second pivot:
 
     $$
     R_3 \leftarrow R_3 - \frac{3}{2}R_2:
@@ -729,10 +729,10 @@ title: "Matrix operations"
     <strong>Step 1:</strong> Find the largest element in absolute value in the first column.
 
     $$
-    |a_{11}| = 1, \quad |a_{21}| = 3, \quad |a_{31}| = 2.
+    |a_{1,1}| = 1, \quad |a_{2,1}| = 3, \quad |a_{3,1}| = 2.
     $$
 
-    The maximum is \(|a_{21}| = 3\), so we swap rows 1 and 2:
+    The maximum is \(|a_{2,1}| = 3\), so we swap rows 1 and 2:
 
     $$
     R_1 \leftrightarrow R_2:
@@ -744,7 +744,7 @@ title: "Matrix operations"
     \end{pmatrix}.
     $$
 
-    Now eliminate below the pivot \(a_{11} = 3\):
+    Now eliminate below the pivot \(a_{1,1} = 3\):
 
     \begin{align*}
     &R_2 \leftarrow R_2 - \frac{1}{3}R_1:
@@ -783,7 +783,7 @@ title: "Matrix operations"
     \end{pmatrix}.
     $$
 
-    Eliminate below the pivot \(a_{22} = \frac{11}{3}\):
+    Eliminate below the pivot \(a_{2,2} = \frac{11}{3}\):
 
     $$
     R_3 \leftarrow R_3 - \frac{7}{11}R_2:
@@ -813,7 +813,7 @@ title: "Matrix operations"
 
     <strong>Without partial pivoting:</strong>
 
-    Using \(a_{11} = \frac{1}{10000}\) as the pivot:
+    Using \(a_{1,1} = \frac{1}{10000}\) as the pivot:
 
     $$
     R_2 \leftarrow R_2 - 10000\,R_1.
@@ -837,7 +837,7 @@ title: "Matrix operations"
 
     <strong>With partial pivoting:</strong>
 
-    Since \(|a_{21}| = 1 > |a_{11}| = \frac{1}{10000}\), we swap rows:
+    Since \(|a_{2,1}| = 1 > |a_{1,1}| = \frac{1}{10000}\), we swap rows:
 
     $$
     R_1 \leftrightarrow R_2:
@@ -848,7 +848,7 @@ title: "Matrix operations"
     \end{pmatrix}.
     $$
 
-    Now eliminate using \(a_{11} = 1\) as the pivot:
+    Now eliminate using \(a_{1,1} = 1\) as the pivot:
 
     $$
     R_2 \leftarrow R_2 - \frac{1}{10000}R_1:

@@ -122,8 +122,8 @@ title: "System of linear equations"
 
     $$
     \left(\begin{array}{cccc|c}
-    \tilde{a}_{11} & \tilde{a}_{12} & \cdots & \tilde{a}_{1n} & \tilde{b}_1 \\
-    0 & \tilde{a}_{22} & \cdots & \tilde{a}_{2n} & \tilde{b}_2 \\
+    \tilde{a}_{1,1} & \tilde{a}_{1,2} & \cdots & \tilde{a}_{1n} & \tilde{b}_1 \\
+    0 & \tilde{a}_{2,2} & \cdots & \tilde{a}_{2n} & \tilde{b}_2 \\
     \vdots & \vdots & \ddots & \vdots & \vdots \\
     0 & 0 & \cdots & \tilde{a}_{nn} & \tilde{b}_n
     \end{array}\right)
@@ -649,8 +649,8 @@ title: "System of linear equations"
 
     \begin{align*}
     y_1 &= b_1\\
-    y_2 &= b_2 - \ell_{21} \; y_1\\
-    y_3 &= b_3 - \ell_{31} \; y_1 - \ell_{32} \; y_2\\
+    y_2 &= b_2 - \ell_{2,1} \; y_1\\
+    y_3 &= b_3 - \ell_{3,1} \; y_1 - \ell_{3,2} \; y_2\\
     &\vdots\\
     y_i &= b_i - \sum_{j=1}^{i-1} \ell_{ij} \; y_j
     \end{align*}
@@ -899,8 +899,8 @@ title: "System of linear equations"
     $$
     {\boldsymbol  A}=
     \begin{pmatrix}
-    a_{11} & a_{12} & \dots & a_{1m}\\
-    a_{21} & a_{22} & \dots & a_{2m}\\
+    a_{1,1} & a_{1,2} & \dots & a_{1m}\\
+    a_{2,1} & a_{2,2} & \dots & a_{2m}\\
     \vdots  & \vdots  & \dots & \vdots \\
     a_{m1} & a_{m2} & \dots & a_{mm}\\
     \end{pmatrix}
@@ -946,8 +946,8 @@ title: "System of linear equations"
     $$
     {\boldsymbol  A}=
     \begin{pmatrix}
-    a_{11} & a_{12} \\[1ex]
-    a_{21} & a_{22} 
+    a_{1,1} & a_{1,2} \\[1ex]
+    a_{2,1} & a_{2,2} 
     \end{pmatrix}
     \qquad
     {\boldsymbol  b}=
@@ -958,31 +958,31 @@ title: "System of linear equations"
     \qquad
     {\boldsymbol  A}_1=
     \begin{pmatrix}
-    b_{1} & a_{12} \\[1ex]
-    b_{2} & a_{22} 
+    b_{1} & a_{1,2} \\[1ex]
+    b_{2} & a_{2,2} 
     \end{pmatrix}
     \qquad
     {\boldsymbol  A}_2=
     \begin{pmatrix}
-    a_{11} & b_{1} \\[1ex]
-    a_{21} & b_{2} 
+    a_{1,1} & b_{1} \\[1ex]
+    a_{2,1} & b_{2} 
     \end{pmatrix}
     $$
 
     and
 
     \begin{align*}
-    \det({\boldsymbol  A})   &= a_{11} \; a_{22} - a_{12} \; a_{21}\\[1ex]
-    \det({\boldsymbol  A}_1) &= b_1 \; a_{22}-a_{12}\;b_2\\[1ex]
-    \det({\boldsymbol  A}_2) &= a_{11}\;b_2  - b_{1} \; a_{21}
+    \det({\boldsymbol  A})   &= a_{1,1} \; a_{2,2} - a_{1,2} \; a_{2,1}\\[1ex]
+    \det({\boldsymbol  A}_1) &= b_1 \; a_{2,2}-a_{1,2}\;b_2\\[1ex]
+    \det({\boldsymbol  A}_2) &= a_{1,1}\;b_2  - b_{1} \; a_{2,1}
     \end{align*}
 
     If $\det({\boldsymbol  A}) \neq 0$, we then have:
 
     $$
     \left\{ \begin{array}{ll}
-      a_{11} \; {x}_1 + a_{12} \; {x}_2  & = b_1\\[2ex]
-      a_{21} \; {x}_1 + a_{22} \; {x}_2  & = b_2
+      a_{1,1} \; {x}_1 + a_{1,2} \; {x}_2  & = b_1\\[2ex]
+      a_{2,1} \; {x}_1 + a_{2,2} \; {x}_2  & = b_2
     \end{array} \right.
     ~~~\Longrightarrow~~~
     (\tilde{x}_1, \tilde{x}_2) = \left(~~{\frac{\det({\boldsymbol  A}_1)}{\det({\boldsymbol  A})},~~ \frac{\det({\boldsymbol  A}_2)}{\det({\boldsymbol  A})}} ~~\right)
@@ -1109,9 +1109,9 @@ title: "System of linear equations"
     $$
     {\boldsymbol  A}=
     \begin{pmatrix}
-    a_{11} & a_{12} & a_{13} \\[1ex]
-    a_{21} & a_{22} & a_{23} \\[1ex]
-    a_{31} & a_{32} & a_{33}
+    a_{1,1} & a_{1,2} & a_{1,3} \\[1ex]
+    a_{2,1} & a_{2,2} & a_{2,3} \\[1ex]
+    a_{3,1} & a_{3,2} & a_{3,3}
     \end{pmatrix}
     \qquad
     {\boldsymbol  b}=
@@ -1125,33 +1125,33 @@ title: "System of linear equations"
     $$
     {\boldsymbol  A}_1=
     \begin{pmatrix}
-    b_{1} & a_{12} & a_{13} \\[1ex]
-    b_{2} & a_{22} & a_{23} \\[1ex]
-    b_{3} & a_{32} & a_{33}
+    b_{1} & a_{1,2} & a_{1,3} \\[1ex]
+    b_{2} & a_{2,2} & a_{2,3} \\[1ex]
+    b_{3} & a_{3,2} & a_{3,3}
     \end{pmatrix}
     \qquad
     {\boldsymbol  A}_2=
     \begin{pmatrix}
-    a_{11} & b_{1} & a_{13} \\[1ex]
-    a_{21} & b_{2} & a_{23} \\[1ex]
-    a_{31} & b_{3} & a_{33}
+    a_{1,1} & b_{1} & a_{1,3} \\[1ex]
+    a_{2,1} & b_{2} & a_{2,3} \\[1ex]
+    a_{3,1} & b_{3} & a_{3,3}
     \end{pmatrix}
     \qquad
     {\boldsymbol  A}_3=
     \begin{pmatrix}
-    a_{11} & a_{12} & b_{1} \\[1ex]
-    a_{21} & a_{22} & b_{2} \\[1ex]
-    a_{31} & a_{32} & b_{3}
+    a_{1,1} & a_{1,2} & b_{1} \\[1ex]
+    a_{2,1} & a_{2,2} & b_{2} \\[1ex]
+    a_{3,1} & a_{3,2} & b_{3}
     \end{pmatrix}
     $$
 
     and (Sarrus rule)
 
     \begin{align*}
-    \det({\boldsymbol  A})   &= a_{11} a_{22} a_{33} + a_{12} a_{23} a_{31} + a_{13} a_{21} a_{32} -  a_{13} a_{22} a_{31} - a_{12} a_{21} a_{33} - a_{11} a_{23} a_{32}\\[1ex]
-    \det({\boldsymbol  A}_1)   &= b_1 a_{22} a_{33} + a_{12} a_{23} b_3 + a_{13} b_2 a_{32} -  a_{13} a_{22} b_3 - a_{12} b_2 a_{33} - b_1 a_{23} a_{32}\\[1ex]
-    \det({\boldsymbol  A}_2)   &= a_{11} b_2 a_{33} + b_1 a_{23} a_{31} + a_{13} a_{21} b_3 -  a_{13} b_2 a_{31} - b_1 a_{21} a_{33} - a_{11} a_{23} b_3\\[1ex]
-    \det({\boldsymbol  A}_3)   &= a_{11} a_{22} b_3 + a_{12} b_2 a_{31} + b_1 a_{21} a_{32} -  b_1 a_{22} a_{31} - a_{12} a_{21} b_3 - a_{11} b_2 a_{32}
+    \det({\boldsymbol  A})   &= a_{1,1} a_{2,2} a_{3,3} + a_{1,2} a_{2,3} a_{3,1} + a_{1,3} a_{2,1} a_{3,2} -  a_{1,3} a_{2,2} a_{3,1} - a_{1,2} a_{2,1} a_{3,3} - a_{1,1} a_{2,3} a_{3,2}\\[1ex]
+    \det({\boldsymbol  A}_1)   &= b_1 a_{2,2} a_{3,3} + a_{1,2} a_{2,3} b_3 + a_{1,3} b_2 a_{3,2} -  a_{1,3} a_{2,2} b_3 - a_{1,2} b_2 a_{3,3} - b_1 a_{2,3} a_{3,2}\\[1ex]
+    \det({\boldsymbol  A}_2)   &= a_{1,1} b_2 a_{3,3} + b_1 a_{2,3} a_{3,1} + a_{1,3} a_{2,1} b_3 -  a_{1,3} b_2 a_{3,1} - b_1 a_{2,1} a_{3,3} - a_{1,1} a_{2,3} b_3\\[1ex]
+    \det({\boldsymbol  A}_3)   &= a_{1,1} a_{2,2} b_3 + a_{1,2} b_2 a_{3,1} + b_1 a_{2,1} a_{3,2} -  b_1 a_{2,2} a_{3,1} - a_{1,2} a_{2,1} b_3 - a_{1,1} b_2 a_{3,2}
     \end{align*}
 
     If $\det({\boldsymbol  A}) \neq 0$, we then have:

@@ -33,7 +33,7 @@
       normalize: (n) => `Rendiamo il pivot uguale a 1: moltiplichiamo la riga ${n.row + 1} per l'inverso del pivot.`,
       eliminate: (n) => `Annulliamo l'elemento in posizione (${n.row + 1},${n.col + 1}) sotto il pivot: moltiplicatore ${tex(n.mult)}.`,
       eliminateUp: (n) => `Annulliamo l'elemento in posizione (${n.row + 1},${n.col + 1}) sopra il pivot.`,
-      luMult: (n) => `Moltiplicatore \\(\\ell_{${n.row + 1}${n.col + 1}} = ${n.mult.tex()}\\): lo scriviamo in \\(\\boldsymbol L\\) e facciamo \\(R_{${n.row + 1}} \\leftarrow R_{${n.row + 1}} - \\ell_{${n.row + 1}${n.col + 1}}\\,R_{${n.col + 1}}\\).`,
+      luMult: (n) => `Moltiplicatore \\(\\ell_{${n.row + 1},${n.col + 1}} = ${n.mult.tex()}\\): lo scriviamo in \\(\\boldsymbol L\\) e facciamo \\(R_{${n.row + 1}} \\leftarrow R_{${n.row + 1}} - \\ell_{${n.row + 1},${n.col + 1}}\\,R_{${n.col + 1}}\\).`,
       luZeroCol: (n) => `Colonna ${n.col + 1}: sotto la diagonale sono già tutti zeri (e il pivot è nullo): si passa oltre.`,
       echelonDone: (r) => `Forma a scala raggiunta: ${r} pivot, quindi il rango è ${r}.`,
       rrefDone: "Forma ridotta raggiunta: ogni pivot vale 1 ed è l'unico elemento non nullo della sua colonna.",
@@ -43,7 +43,7 @@
       lineAuto: "riga o colonna con più zeri", alongRow: (i) => `lungo la riga ${i}`, alongCol: (j) => `lungo la colonna ${j}`,
       expandAlong: (l) => `Sviluppiamo lungo ${l.type === "row" ? "la riga" : "la colonna"} ${l.idx + 1}${""}`,
       zeroTerms: "i termini con \\(a_{ij} = 0\\) sono nulli e non vanno calcolati",
-      subDet: (i, j) => `Calcolo di \\(\\det(\\boldsymbol A_{${i}${j}})\\)`,
+      subDet: (i, j) => `Calcolo di \\(\\det(\\boldsymbol A_{${i},${j}})\\)`,
       sarrusOnly3: "La regola di Sarrus vale solo per le matrici 3×3.",
       detEffect: "effetto sul determinante", swapSign: "cambia segno", unchanged: "non cambia", timesLambda: (l) => `moltiplicato per \\(${l.tex()}\\)`,
       detTriangular: "La matrice è triangolare superiore: il suo determinante è il prodotto degli elementi sulla diagonale; ogni scambio di righe ha cambiato il segno.",
@@ -117,7 +117,7 @@
       normalize: (n) => `Make the pivot equal to 1: multiply row ${n.row + 1} by the inverse of the pivot.`,
       eliminate: (n) => `Eliminate the entry in position (${n.row + 1},${n.col + 1}) below the pivot: multiplier ${tex(n.mult)}.`,
       eliminateUp: (n) => `Eliminate the entry in position (${n.row + 1},${n.col + 1}) above the pivot.`,
-      luMult: (n) => `Multiplier \\(\\ell_{${n.row + 1}${n.col + 1}} = ${n.mult.tex()}\\): store it in \\(\\boldsymbol L\\) and apply \\(R_{${n.row + 1}} \\leftarrow R_{${n.row + 1}} - \\ell_{${n.row + 1}${n.col + 1}}\\,R_{${n.col + 1}}\\).`,
+      luMult: (n) => `Multiplier \\(\\ell_{${n.row + 1},${n.col + 1}} = ${n.mult.tex()}\\): store it in \\(\\boldsymbol L\\) and apply \\(R_{${n.row + 1}} \\leftarrow R_{${n.row + 1}} - \\ell_{${n.row + 1},${n.col + 1}}\\,R_{${n.col + 1}}\\).`,
       luZeroCol: (n) => `Column ${n.col + 1}: the entries below the diagonal are already zero (and the pivot is zero): move on.`,
       echelonDone: (r) => `Row echelon form reached: ${r} pivots, so the rank is ${r}.`,
       rrefDone: "Reduced form reached: every pivot equals 1 and is the only nonzero entry in its column.",
@@ -126,7 +126,7 @@
       lineAuto: "row or column with most zeros", alongRow: (i) => `along row ${i}`, alongCol: (j) => `along column ${j}`,
       expandAlong: (l) => `Expand along ${l.type === "row" ? "row" : "column"} ${l.idx + 1}`,
       zeroTerms: "the terms with \\(a_{ij} = 0\\) vanish and need not be computed",
-      subDet: (i, j) => `Computing \\(\\det(\\boldsymbol A_{${i}${j}})\\)`,
+      subDet: (i, j) => `Computing \\(\\det(\\boldsymbol A_{${i},${j}})\\)`,
       sarrusOnly3: "The Sarrus rule only applies to 3×3 matrices.",
       detEffect: "effect on the determinant", swapSign: "changes sign", unchanged: "unchanged", timesLambda: (l) => `multiplied by \\(${l.tex()}\\)`,
       detTriangular: "The matrix is upper triangular: its determinant is the product of the diagonal entries; every row swap changed the sign.",
@@ -810,17 +810,17 @@
     }
     const lab = t.line.type === "row" ? `i = ${t.line.idx + 1}` : `j = ${t.line.idx + 1}`;
     const formula = t.line.type === "row"
-      ? `\\det(${name}) = \\sum_{j=1}^{${n}} (-1)^{${t.line.idx + 1}+j}\\, a_{${t.line.idx + 1}j}\\, \\det(${name}_{${t.line.idx + 1}j})`
-      : `\\det(${name}) = \\sum_{i=1}^{${n}} (-1)^{i+${t.line.idx + 1}}\\, a_{i${t.line.idx + 1}}\\, \\det(${name}_{i${t.line.idx + 1}})`;
+      ? `\\det(${name}) = \\sum_{j=1}^{${n}} (-1)^{${t.line.idx + 1}+j}\\, a_{${t.line.idx + 1},j}\\, \\det(${name}_{${t.line.idx + 1},j})`
+      : `\\det(${name}) = \\sum_{i=1}^{${n}} (-1)^{i+${t.line.idx + 1}}\\, a_{i,${t.line.idx + 1}}\\, \\det(${name}_{i,${t.line.idx + 1}})`;
     const termini = t.terms.map((x, k) => {
       const segno = x.sign > 0 ? (k ? " + " : "") : " - ";
-      if (x.zero) return `${segno}${x.a.texP()}\\cdot\\det(${name}_{${x.i + 1}${x.j + 1}})`;
+      if (x.zero) return `${segno}${x.a.texP()}\\cdot\\det(${name}_{${x.i + 1},${x.j + 1}})`;
       return `${segno}${x.a.texP()}\\cdot\\det${LA.texMatrix(x.minor)}`;
     }).join("");
     const zeri = t.terms.some((x) => x.zero) ? `<p class="la-note">(${TXT.zeroTerms})</p>` : "";
     cards.push({ title: TXT.expandAlong(t.line) + ` <span class="la-note">(${lab})</span>`, html: disp(formula) + disp(`= ${termini}`) + zeri });
     t.terms.filter((x) => !x.zero).forEach((x) => {
-      const sub = `${name}_{${x.i + 1}${x.j + 1}}`;
+      const sub = `${name}_{${x.i + 1},${x.j + 1}}`;
       if (x.sub.n >= 3) cards.push({ title: TXT.subDet(x.i + 1, x.j + 1), html: "" });
       laplaceCards(x.sub, cards, sub, depth + 1);
     });
@@ -888,7 +888,7 @@
     } else {
       let lines = [];
       for (let i = 0; i < n; i++) for (let j = 0; j < n; j++)
-        lines.push(`C_{${i + 1}${j + 1}} = ${(i + j) % 2 ? "-" : "+"}\\det${LA.texMatrix(M.minor(A, i, j))} = ${c.cof[i][j].tex()}`);
+        lines.push(`C_{${i + 1},${j + 1}} = ${(i + j) % 2 ? "-" : "+"}\\det${LA.texMatrix(M.minor(A, i, j))} = ${c.cof[i][j].tex()}`);
       cards.push({ title: TXT.cofactors, html: `<p>${TXT.cofIntro}</p>` + lines.map((l) => disp(l)).join("") });
       cards.push({ title: "\\(\\boldsymbol C\\), \\(\\operatorname{adj}(\\boldsymbol A)\\)", html: disp("\\boldsymbol C = " + LA.texMatrix(c.cof)) + `<p>${TXT.adjIntro}</p>` + disp("\\operatorname{adj}(\\boldsymbol A) = \\boldsymbol C^\\top = " + LA.texMatrix(c.adj)) });
     }
@@ -1219,7 +1219,7 @@
         tb.querySelectorAll(`td[data-j="${j}"]`).forEach((td) => td.classList.add("la-hl"));
         tc.querySelector(`td[data-i="${i}"][data-j="${j}"]`).classList.add("la-hl2");
         const termini = A[i].map((x, k) => `${x.texP()}\\cdot ${B[k][j].texP()}`).join(" + ");
-        spieg.innerHTML = disp(`c_{${i + 1}${j + 1}} = \\sum_{k=1}^{${B.length}} a_{${i + 1}k}\\, b_{k${j + 1}} = ${termini} = ${C[i][j].tex()}`);
+        spieg.innerHTML = disp(`c_{${i + 1},${j + 1}} = \\sum_{k=1}^{${B.length}} a_{${i + 1},k}\\, b_{k,${j + 1}} = ${termini} = ${C[i][j].tex()}`);
         typeset(spieg);
       }
       tc.querySelectorAll("td").forEach((td) => td.addEventListener("click", () => evidenzia(+td.dataset.i, +td.dataset.j)));

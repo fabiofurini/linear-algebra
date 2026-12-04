@@ -410,11 +410,11 @@ title: "Matrices"
 
 ??? soluzione "Solution"
 
-    1. - \(\boldsymbol M_1\): square and symmetric (\(m_{12}=m_{21}=2\)); it is neither diagonal nor triangular.
+    1. - \(\boldsymbol M_1\): square and symmetric (\(m_{1,2}=m_{2,1}=2\)); it is neither diagonal nor triangular.
 
         - \(\boldsymbol M_2\): square and diagonal; hence it is also symmetric, upper triangular and lower triangular.
 
-        - \(\boldsymbol M_3\): square and lower triangular (all entries above the main diagonal are zero); it is not symmetric (e.g., \(m_{21}=5\neq 0=m_{12}\)).
+        - \(\boldsymbol M_3\): square and lower triangular (all entries above the main diagonal are zero); it is not symmetric (e.g., \(m_{2,1}=5\neq 0=m_{1,2}\)).
 
         - \(\boldsymbol M_4\in\R^{2\times 3}\): not square, hence none of the other properties applies.
 
@@ -576,16 +576,16 @@ title: "Matrices"
 
 ??? soluzione "Solution"
 
-    The second column contains two zeros, so we expand along it: only the entry \(a_{32}=4\) contributes,
+    The second column contains two zeros, so we expand along it: only the entry \(a_{3,2}=4\) contributes,
 
     $$
-    \det(\boldsymbol A)=0\cdot C_{12}+0\cdot C_{22}+4\cdot C_{32}.
+    \det(\boldsymbol A)=0\cdot C_{1,2}+0\cdot C_{2,2}+4\cdot C_{3,2}.
     $$
 
     The cofactor is
 
     $$
-    C_{32}=(-1)^{3+2}\det
+    C_{3,2}=(-1)^{3+2}\det
     \begin{pmatrix}
     2 & 1\\
     3 & -2
@@ -626,16 +626,16 @@ title: "Matrices"
 
 ??? soluzione "Solution"
 
-    The second row has only one non-zero entry, \(a_{23}=2\). Expanding along the second row:
+    The second row has only one non-zero entry, \(a_{2,3}=2\). Expanding along the second row:
 
     $$
-    \det(\boldsymbol A)=a_{23}\,C_{23}=2\cdot(-1)^{2+3}\det(\boldsymbol A_{23})=-2\det(\boldsymbol A_{23}),
+    \det(\boldsymbol A)=a_{2,3}\,C_{2,3}=2\cdot(-1)^{2+3}\det(\boldsymbol A_{2,3})=-2\det(\boldsymbol A_{2,3}),
     $$
 
-    where \(\boldsymbol A_{23}\) is obtained by deleting row \(2\) and column \(3\):
+    where \(\boldsymbol A_{2,3}\) is obtained by deleting row \(2\) and column \(3\):
 
     $$
-    \boldsymbol A_{23}=
+    \boldsymbol A_{2,3}=
     \begin{pmatrix}
     1 & 2 & 3\\
     4 & 1 & 2\\
@@ -643,10 +643,10 @@ title: "Matrices"
     \end{pmatrix}.
     $$
 
-    We expand \(\det(\boldsymbol A_{23})\) along its third row, which contains a zero:
+    We expand \(\det(\boldsymbol A_{2,3})\) along its third row, which contains a zero:
 
     \begin{align*}
-    \det(\boldsymbol A_{23})
+    \det(\boldsymbol A_{2,3})
     &=
     1\cdot(-1)^{3+1}\det\begin{pmatrix}2 & 3\\ 1 & 2\end{pmatrix}
     +0

@@ -296,7 +296,7 @@ title: "Matrix operations"
 
 ??? soluzione "Solution"
 
-    The first pivot is \(a_{11} = 1\); we eliminate the entries below it, then we look for the next pivot:
+    The first pivot is \(a_{1,1} = 1\); we eliminate the entries below it, then we look for the next pivot:
 
     \begin{align*}
     &\left(
@@ -408,7 +408,7 @@ title: "Matrix operations"
 
 ??? soluzione "Solution"
 
-    Since \(a_{11} = 0\), we start with a row swap:
+    Since \(a_{1,1} = 0\), we start with a row swap:
 
     \begin{align*}
     &\left(

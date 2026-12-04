@@ -230,11 +230,11 @@ title: "Eigenvalues and eigenvectors"
 
 !!! teorema "Observation 1: eigenvalues of triangular and diagonal matrices"
 
-    Let \( \boldsymbol Q \in \R^{n\times n} \) be an upper triangular, a lower triangular or a diagonal matrix. Then the eigenvalues of \( \boldsymbol Q \) are its diagonal entries \( q_{11}, q_{22}, \dots, q_{nn} \).
+    Let \( \boldsymbol Q \in \R^{n\times n} \) be an upper triangular, a lower triangular or a diagonal matrix. Then the eigenvalues of \( \boldsymbol Q \) are its diagonal entries \( q_{1,1}, q_{2,2}, \dots, q_{nn} \).
 
 ??? dimostrazione "Proof"
 
-    If \( \boldsymbol Q \) is triangular (or diagonal), then also \( \boldsymbol Q-\lambda\boldsymbol I \) is triangular (or diagonal), with diagonal entries \( q_{11}-\lambda, \dots, q_{nn}-\lambda \). Recall that the determinant of a triangular matrix is the product of its diagonal entries. Hence
+    If \( \boldsymbol Q \) is triangular (or diagonal), then also \( \boldsymbol Q-\lambda\boldsymbol I \) is triangular (or diagonal), with diagonal entries \( q_{1,1}-\lambda, \dots, q_{nn}-\lambda \). Recall that the determinant of a triangular matrix is the product of its diagonal entries. Hence
 
     $$
     \det(\boldsymbol Q-\lambda\boldsymbol I)=\prod_{i=1}^{n}(q_{ii}-\lambda),
@@ -290,7 +290,7 @@ title: "Eigenvalues and eigenvectors"
     Let \( \boldsymbol Q \in \R^{n\times n} \) be a square matrix. The <strong>trace</strong> of \( \boldsymbol Q \) is the sum of its diagonal entries:
 
     $$
-    \operatorname{tr}(\boldsymbol Q)=\sum_{i=1}^{n} q_{ii}=q_{11}+q_{22}+\dots+q_{nn}.
+    \operatorname{tr}(\boldsymbol Q)=\sum_{i=1}^{n} q_{ii}=q_{1,1}+q_{2,2}+\dots+q_{nn}.
     $$
 
 - The characteristic polynomial \( p(\lambda)=\det(\boldsymbol Q-\lambda\boldsymbol I) \) has degree \( n \). Over the complex numbers, a polynomial of degree \( n \) has exactly \( n \) roots \( \lambda_1,\lambda_2,\dots,\lambda_n \in \C \), provided that each root is counted as many times as its <strong>multiplicity</strong> (the number of times the factor \( (\lambda_i-\lambda) \) appears in the factorization). Hence
@@ -315,7 +315,7 @@ title: "Eigenvalues and eigenvectors"
 
 ??? dimostrazione "Proof (Idea of the proof)"
 
-    Setting \( \lambda=0 \) in \( p(\lambda)=(\lambda_1-\lambda)\cdots(\lambda_n-\lambda) \) gives \( \det(\boldsymbol Q)=p(0)=\lambda_1\,\lambda_2\cdots\lambda_n \). For the trace, we compare the coefficients of \( \lambda^{n-1} \): in the product \( (\lambda_1-\lambda)\cdots(\lambda_n-\lambda) \) this coefficient is \( (-1)^{n-1}\sum_{i=1}^n\lambda_i \), while in \( \det(\boldsymbol Q-\lambda\boldsymbol I) \) the power \( \lambda^{n-1} \) only comes from the product of the diagonal entries \( (q_{11}-\lambda)\cdots(q_{nn}-\lambda) \), and its coefficient is \( (-1)^{n-1}\sum_{i=1}^n q_{ii} \). <span class="qed">□</span>
+    Setting \( \lambda=0 \) in \( p(\lambda)=(\lambda_1-\lambda)\cdots(\lambda_n-\lambda) \) gives \( \det(\boldsymbol Q)=p(0)=\lambda_1\,\lambda_2\cdots\lambda_n \). For the trace, we compare the coefficients of \( \lambda^{n-1} \): in the product \( (\lambda_1-\lambda)\cdots(\lambda_n-\lambda) \) this coefficient is \( (-1)^{n-1}\sum_{i=1}^n\lambda_i \), while in \( \det(\boldsymbol Q-\lambda\boldsymbol I) \) the power \( \lambda^{n-1} \) only comes from the product of the diagonal entries \( (q_{1,1}-\lambda)\cdots(q_{nn}-\lambda) \), and its coefficient is \( (-1)^{n-1}\sum_{i=1}^n q_{ii} \). <span class="qed">□</span>
 
 <a id="box-texexpboxTraceDet-7"></a>
 
@@ -560,16 +560,16 @@ title: "Eigenvalues and eigenvectors"
         $$
         \Delta_k=\det
         \begin{pmatrix}
-        q_{11} & \cdots & q_{1k}\\
+        q_{1,1} & \cdots & q_{1k}\\
         \vdots & \ddots & \vdots\\
         q_{k1} & \cdots & q_{kk}
         \end{pmatrix},
         \qquad k=1,2,\dots,n.
         $$
 
-- A matrix \( \boldsymbol Q\in\R^{n\times n} \) has exactly \( n \) leading principal minors \( \Delta_1=q_{11},\ \Delta_2,\ \dots,\ \Delta_n=\det(\boldsymbol Q) \).
+- A matrix \( \boldsymbol Q\in\R^{n\times n} \) has exactly \( n \) leading principal minors \( \Delta_1=q_{1,1},\ \Delta_2,\ \dots,\ \Delta_n=\det(\boldsymbol Q) \).
 
-- For \( n=3 \), the principal minors are: of order 1, \( q_{11},q_{22},q_{33} \); of order 2, the determinants of the submatrices with indices \( \{1,2\} \), \( \{1,3\} \), \( \{2,3\} \); of order 3, \( \det(\boldsymbol Q) \).
+- For \( n=3 \), the principal minors are: of order 1, \( q_{1,1},q_{2,2},q_{3,3} \); of order 2, the determinants of the submatrices with indices \( \{1,2\} \), \( \{1,3\} \), \( \{2,3\} \); of order 3, \( \det(\boldsymbol Q) \).
 
 <a id="box-theoSylvester-11"></a>
 
@@ -682,7 +682,7 @@ title: "Eigenvalues and eigenvectors"
 
     To decide whether it is positive semidefinite we check <strong>all</strong> principal minors:
 
-    - order 1: \( q_{11}=1,\ q_{22}=2,\ q_{33}=1 \);
+    - order 1: \( q_{1,1}=1,\ q_{2,2}=2,\ q_{3,3}=1 \);
 
     - order 2: \( \det\begin{pmatrix}1 & 1\\ 1 & 2\end{pmatrix}=1,\ \ \det\begin{pmatrix}1 & 0\\ 0 & 1\end{pmatrix}=1,\ \ \det\begin{pmatrix}2 & 1\\ 1 & 1\end{pmatrix}=1 \);
 
@@ -718,7 +718,7 @@ title: "Eigenvalues and eigenvectors"
     \boldsymbol x' \boldsymbol Q \, \boldsymbol x=-1<0.
     $$
 
-    The principal minor \( q_{22}=-1 \) (which is not a leading one) detects this. In fact, the eigenvalues are \( 0 \) and \( -1 \), and \( \boldsymbol Q \) is negative semidefinite.
+    The principal minor \( q_{2,2}=-1 \) (which is not a leading one) detects this. In fact, the eigenvalues are \( 0 \) and \( -1 \), and \( \boldsymbol Q \) is negative semidefinite.
 
 !!! interattivo "Try it in the lab"
 

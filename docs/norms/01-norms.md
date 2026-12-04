@@ -680,8 +680,8 @@ title: "Norms"
     $$
     \underbrace{
     \begin{pmatrix}
-    q_{11} & q_{12} & \ldots & q_{1n} \\[0.5ex]
-    q_{21} & q_{22} & \ldots & q_{2n} \\[0.5ex]
+    q_{1,1} & q_{1,2} & \ldots & q_{1n} \\[0.5ex]
+    q_{2,1} & q_{2,2} & \ldots & q_{2n} \\[0.5ex]
     \vdots & \vdots & \ddots & \vdots \\[0.5ex]
     q_{n1} & q_{n2} & \ldots & q_{nn}
     \end{pmatrix}}_{\,\boldsymbol{Q}} \in \mathbb{R}^{n \times n}

@@ -18,7 +18,7 @@ title: "Factorization of matrices"
 
 ??? soluzione "Solution"
 
-    The first pivot is \(a_{11} = 4\) and the multiplier is \(\ell_{21} = \frac{6}{4} = \frac{3}{2}\):
+    The first pivot is \(a_{1,1} = 4\) and the multiplier is \(\ell_{2,1} = \frac{6}{4} = \frac{3}{2}\):
 
     \begin{align*}
     &\left(
@@ -82,7 +82,7 @@ title: "Factorization of matrices"
 
 ??? soluzione "Solution"
 
-    The multipliers are \(\ell_{21} = \frac{2}{1} = 2\), \(\ell_{31} = \frac{3}{1} = 3\) and, after the first step, \(\ell_{32} = \frac{2}{1} = 2\):
+    The multipliers are \(\ell_{2,1} = \frac{2}{1} = 2\), \(\ell_{3,1} = \frac{3}{1} = 3\) and, after the first step, \(\ell_{3,2} = \frac{2}{1} = 2\):
 
     \begin{align*}
     &\left(
@@ -180,7 +180,7 @@ title: "Factorization of matrices"
 
         All the leading principal minors are nonzero, so the LU factorization exists.
 
-    2. The multipliers are \(\ell_{21} = \frac{1}{2}\), \(\ell_{31} = \frac{-1}{2} = -\frac{1}{2}\) and, after the first step, \(\ell_{32} = \frac{9}{-3} = -3\):
+    2. The multipliers are \(\ell_{2,1} = \frac{1}{2}\), \(\ell_{3,1} = \frac{-1}{2} = -\frac{1}{2}\) and, after the first step, \(\ell_{3,2} = \frac{9}{-3} = -3\):
 
         \begin{align*}
         &\left(
@@ -231,7 +231,7 @@ title: "Factorization of matrices"
         \end{pmatrix}.
         $$
 
-        Indeed \(u_{11} = 2\), \(u_{22} = \frac{-6}{2} = -3\) and \(u_{33} = \frac{-108}{-6} = 18\). Verification:
+        Indeed \(u_{1,1} = 2\), \(u_{2,2} = \frac{-6}{2} = -3\) and \(u_{3,3} = \frac{-108}{-6} = 18\). Verification:
 
         $$
         \boldsymbol L\boldsymbol U=
@@ -270,7 +270,7 @@ title: "Factorization of matrices"
 
     We have \(\det(\boldsymbol A) = 1\cdot(4-1) - 2\cdot(2-0) + 0 = -1 \neq 0\), but \(\det(\boldsymbol A_{[2]}) = 1\cdot 4 - 2\cdot 2 = 0\): the LU factorization without row swaps does not exist.
 
-    Gaussian elimination: \(\ell_{21} = 2\) and \(\ell_{31} = 0\) (the entry \(a_{31}\) is already zero). Then the entry in position \((2,2)\) is zero and we swap rows 2 and 3, swapping also the multipliers (now \(\ell_{21} = 0\), \(\ell_{31} = 2\)):
+    Gaussian elimination: \(\ell_{2,1} = 2\) and \(\ell_{3,1} = 0\) (the entry \(a_{3,1}\) is already zero). Then the entry in position \((2,2)\) is zero and we swap rows 2 and 3, swapping also the multipliers (now \(\ell_{2,1} = 0\), \(\ell_{3,1} = 2\)):
 
     \begin{align*}
     &\left(
@@ -296,7 +296,7 @@ title: "Factorization of matrices"
     \right) \hspace{1em} \text{(} R_2 \leftrightarrow R_3 \text{)}
     \end{align*}
 
-    The entry below the second pivot is already zero, so \(\ell_{32} = 0\). Hence
+    The entry below the second pivot is already zero, so \(\ell_{3,2} = 0\). Hence
 
     $$
     \boldsymbol P=
@@ -359,7 +359,7 @@ title: "Factorization of matrices"
 
 ??? soluzione "Solution"
 
-    Since \(a_{11} = 0\), we swap rows 1 and 2 (no multiplier has been computed yet). Then \(\ell_{21} = \frac{0}{2} = 0\), \(\ell_{31} = \frac{4}{2} = 2\) and, after the first step, \(\ell_{32} = \frac{3}{1} = 3\):
+    Since \(a_{1,1} = 0\), we swap rows 1 and 2 (no multiplier has been computed yet). Then \(\ell_{2,1} = \frac{0}{2} = 0\), \(\ell_{3,1} = \frac{4}{2} = 2\) and, after the first step, \(\ell_{3,2} = \frac{3}{1} = 3\):
 
     \begin{align*}
     &\left(
@@ -457,7 +457,7 @@ title: "Factorization of matrices"
 
 ??? soluzione "Solution"
 
-    The multipliers are \(\ell_{21} = \frac{6}{3} = 2\) and \(\ell_{31} = \frac{3}{3} = 1\):
+    The multipliers are \(\ell_{2,1} = \frac{6}{3} = 2\) and \(\ell_{3,1} = \frac{3}{3} = 1\):
 
     \begin{align*}
     &\left(
@@ -483,7 +483,7 @@ title: "Factorization of matrices"
     \right) \hspace{1em} \text{(} R_3 \leftarrow R_3 - R_1 \text{)}
     \end{align*}
 
-    The entry in position \((3,2)\) is already zero, so \(\ell_{32} = 0\) and
+    The entry in position \((3,2)\) is already zero, so \(\ell_{3,2} = 0\) and
 
     $$
     \boldsymbol L=
@@ -540,7 +540,7 @@ title: "Factorization of matrices"
         \det(\boldsymbol A_{[3]}) = 1\cdot(k-1) - 1\cdot(1-0) + 0 = k-2.
         $$
 
-        They are all nonzero if and only if \(k\neq 1\) and \(k\neq 2\). For these values, \(\ell_{21} = 1\), \(\ell_{31} = 0\) and \(\ell_{32} = \frac{1}{k-1}\):
+        They are all nonzero if and only if \(k\neq 1\) and \(k\neq 2\). For these values, \(\ell_{2,1} = 1\), \(\ell_{3,1} = 0\) and \(\ell_{3,2} = \frac{1}{k-1}\):
 
         \begin{align*}
         &\left(
@@ -577,9 +577,9 @@ title: "Factorization of matrices"
         \end{pmatrix},
         $$
 
-        and indeed \(u_{11}u_{22}u_{33} = k-2 = \det(\boldsymbol A(k))\). For \(k=2\) the matrix is singular.
+        and indeed \(u_{1,1}u_{2,2}u_{3,3} = k-2 = \det(\boldsymbol A(k))\). For \(k=2\) the matrix is singular.
 
-    2. For \(k=1\) we have \(\det(\boldsymbol A(1)) = -1 \neq 0\) but \(\det(\boldsymbol A_{[2]}) = 0\). After \(R_2 \leftarrow R_2 - R_1\) (\(\ell_{21} = 1\), \(\ell_{31} = 0\)) the entry in position \((2,2)\) is zero, so we swap rows 2 and 3 together with their multipliers (now \(\ell_{21} = 0\), \(\ell_{31} = 1\)):
+    2. For \(k=1\) we have \(\det(\boldsymbol A(1)) = -1 \neq 0\) but \(\det(\boldsymbol A_{[2]}) = 0\). After \(R_2 \leftarrow R_2 - R_1\) (\(\ell_{2,1} = 1\), \(\ell_{3,1} = 0\)) the entry in position \((2,2)\) is zero, so we swap rows 2 and 3 together with their multipliers (now \(\ell_{2,1} = 0\), \(\ell_{3,1} = 1\)):
 
         \begin{align*}
         &\left(
@@ -605,7 +605,7 @@ title: "Factorization of matrices"
         \right) \hspace{1em} \text{(} R_2 \leftrightarrow R_3 \text{)}
         \end{align*}
 
-        Then \(\ell_{32} = 0\) and
+        Then \(\ell_{3,2} = 0\) and
 
         $$
         \boldsymbol P=

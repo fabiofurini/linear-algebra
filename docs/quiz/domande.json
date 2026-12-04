@@ -378,7 +378,7 @@
      "$10$",
      "$9$"
     ],
-    "spiegazione": "Gli addendi sono $a_3, a_4, \\dots, a_{12}$: in tutto $12 - 3 + 1 = 10$. Dimenticare il $+1$ dà $9$."
+    "spiegazione": "Gli addendi sono $a_3, a_4, \\dots, a_{1,2}$: in tutto $12 - 3 + 1 = 10$. Dimenticare il $+1$ dà $9$."
    },
    "en": {
     "testo": "How many terms does the sum $\\sum_{j=3}^{12} a_j$ have, where the index $j$ goes from $3$ to $12$?",
@@ -388,7 +388,7 @@
      "$10$",
      "$9$"
     ],
-    "spiegazione": "The terms are $a_3, a_4, \\dots, a_{12}$: $12 - 3 + 1 = 10$ in total. Forgetting the $+1$ gives $9$."
+    "spiegazione": "The terms are $a_3, a_4, \\dots, a_{1,2}$: $12 - 3 + 1 = 10$ in total. Forgetting the $+1$ gives $9$."
    }
   },
   {
@@ -1783,7 +1783,7 @@
    "it": {
     "testo": "Una matrice simmetrica $\\boldsymbol Q \\in \\R^{n\\times n}$ è semidefinita positiva se:",
     "opzioni": [
-     "$\\det(\\boldsymbol Q) \\ge 0$ e $q_{11} \\ge 0$",
+     "$\\det(\\boldsymbol Q) \\ge 0$ e $q_{1,1} \\ge 0$",
      "$\\boldsymbol x'\\boldsymbol Q\\,\\boldsymbol x \\ge 0$ per ogni $\\boldsymbol x \\in \\R^n$",
      "$\\boldsymbol x'\\boldsymbol Q\\,\\boldsymbol x > 0$ per ogni $\\boldsymbol x \\neq \\boldsymbol 0$",
      "tutti i suoi elementi sono $\\ge 0$"
@@ -1793,7 +1793,7 @@
    "en": {
     "testo": "A symmetric matrix $\\boldsymbol Q \\in \\R^{n\\times n}$ is positive semidefinite if:",
     "opzioni": [
-     "$\\det(\\boldsymbol Q) \\ge 0$ and $q_{11} \\ge 0$",
+     "$\\det(\\boldsymbol Q) \\ge 0$ and $q_{1,1} \\ge 0$",
      "$\\boldsymbol x'\\boldsymbol Q\\,\\boldsymbol x \\ge 0$ for every $\\boldsymbol x \\in \\R^n$",
      "$\\boldsymbol x'\\boldsymbol Q\\,\\boldsymbol x > 0$ for every $\\boldsymbol x \\neq \\boldsymbol 0$",
      "all its entries are $\\ge 0$"
@@ -1878,7 +1878,7 @@
      "$3$",
      "$5$"
     ],
-    "spiegazione": "La trasposta scambia righe e colonne: $[\\boldsymbol A']_{13} = a_{31} = 5$. $\\boldsymbol A'$ è $2\\times 3$, con prima riga $(1\\;\\; 3\\;\\; 5)$."
+    "spiegazione": "La trasposta scambia righe e colonne: $[\\boldsymbol A']_{13} = a_{3,1} = 5$. $\\boldsymbol A'$ è $2\\times 3$, con prima riga $(1\\;\\; 3\\;\\; 5)$."
    },
    "en": {
     "testo": "Let $\\boldsymbol A = \\begin{pmatrix} 1 & 2 \\\\ 3 & 4 \\\\ 5 & 6 \\end{pmatrix}$ and let $\\boldsymbol A'$ be its transpose. What is the entry in row $1$ and column $3$ of $\\boldsymbol A'$?",
@@ -1888,7 +1888,7 @@
      "$3$",
      "$5$"
     ],
-    "spiegazione": "The transpose interchanges rows and columns: $[\\boldsymbol A']_{13} = a_{31} = 5$. $\\boldsymbol A'$ is $2\\times 3$, with first row $(1\\;\\; 3\\;\\; 5)$."
+    "spiegazione": "The transpose interchanges rows and columns: $[\\boldsymbol A']_{13} = a_{3,1} = 5$. $\\boldsymbol A'$ is $2\\times 3$, with first row $(1\\;\\; 3\\;\\; 5)$."
    }
   },
   {
@@ -2111,7 +2111,7 @@
    },
    "corretta": 0,
    "it": {
-    "testo": "Sia $\\boldsymbol U$ la forma a scala, con elementi diagonali $u_{11}, \\dots, u_{nn}$, ottenuta dall'eliminazione di Gauss su $\\boldsymbol A \\in \\R^{n\\times n}$ con $s$ scambi di righe e somme di multipli di righe (nessuna riga moltiplicata per uno scalare). Quale formula è corretta?",
+    "testo": "Sia $\\boldsymbol U$ la forma a scala, con elementi diagonali $u_{1,1}, \\dots, u_{nn}$, ottenuta dall'eliminazione di Gauss su $\\boldsymbol A \\in \\R^{n\\times n}$ con $s$ scambi di righe e somme di multipli di righe (nessuna riga moltiplicata per uno scalare). Quale formula è corretta?",
     "opzioni": [
      "$\\det(\\boldsymbol A) = (-1)^{s}\\prod_{i=1}^{n} u_{ii}$",
      "$\\det(\\boldsymbol A) = \\prod_{i=1}^{n} u_{ii}$",
@@ -2121,7 +2121,7 @@
     "spiegazione": "Le somme di righe non cambiano il determinante, ogni scambio cambia il segno, e $\\boldsymbol U$ è triangolare. In particolare $\\det(\\boldsymbol A) = 0$ se e solo se $\\boldsymbol U$ ha uno zero sulla diagonale."
    },
    "en": {
-    "testo": "Let $\\boldsymbol U$ be the echelon form, with diagonal entries $u_{11}, \\dots, u_{nn}$, obtained by Gaussian elimination on $\\boldsymbol A \\in \\R^{n\\times n}$ with $s$ row swaps and additions of multiples of rows (no row multiplied by a scalar). Which formula is correct?",
+    "testo": "Let $\\boldsymbol U$ be the echelon form, with diagonal entries $u_{1,1}, \\dots, u_{nn}$, obtained by Gaussian elimination on $\\boldsymbol A \\in \\R^{n\\times n}$ with $s$ row swaps and additions of multiples of rows (no row multiplied by a scalar). Which formula is correct?",
     "opzioni": [
      "$\\det(\\boldsymbol A) = (-1)^{s}\\prod_{i=1}^{n} u_{ii}$",
      "$\\det(\\boldsymbol A) = \\prod_{i=1}^{n} u_{ii}$",
@@ -2833,7 +2833,7 @@
    "it": {
     "testo": "La matrice $\\boldsymbol A = \\begin{pmatrix} 0 & 1 \\\\ 1 & 1 \\end{pmatrix}$ ammette una fattorizzazione $\\boldsymbol A = \\boldsymbol L\\boldsymbol U$ senza scambi di righe ($\\boldsymbol L$ triangolare inferiore con diagonale di uni, $\\boldsymbol U$ triangolare superiore)?",
     "opzioni": [
-     "no: il pivot $a_{11}$ è nullo",
+     "no: il pivot $a_{1,1}$ è nullo",
      "sì, perché $\\det(\\boldsymbol A) = -1 \\neq 0$",
      "sì, con $\\boldsymbol L = \\boldsymbol I$ e $\\boldsymbol U = \\boldsymbol A$",
      "no, perché $\\boldsymbol A$ è singolare"
@@ -2843,7 +2843,7 @@
    "en": {
     "testo": "Does the matrix $\\boldsymbol A = \\begin{pmatrix} 0 & 1 \\\\ 1 & 1 \\end{pmatrix}$ admit a factorization $\\boldsymbol A = \\boldsymbol L\\boldsymbol U$ without row swaps ($\\boldsymbol L$ lower triangular with ones on the diagonal, $\\boldsymbol U$ upper triangular)?",
     "opzioni": [
-     "no: the pivot $a_{11}$ is zero",
+     "no: the pivot $a_{1,1}$ is zero",
      "yes, because $\\det(\\boldsymbol A) = -1 \\neq 0$",
      "yes, with $\\boldsymbol L = \\boldsymbol I$ and $\\boldsymbol U = \\boldsymbol A$",
      "no, because $\\boldsymbol A$ is singular"
@@ -2861,24 +2861,24 @@
    },
    "corretta": 3,
    "it": {
-    "testo": "Per $\\boldsymbol A \\in \\R^{3\\times 3}$ i minori principali di testa ($\\boldsymbol A_{[k]}$: prime $k$ righe e colonne) sono $\\det(\\boldsymbol A_{[1]}) = 2$, $\\det(\\boldsymbol A_{[2]}) = -16$, $\\det(\\boldsymbol A) = -16$. Quali sono i pivot $u_{11}, u_{22}, u_{33}$ della fattorizzazione $\\boldsymbol A = \\boldsymbol L\\boldsymbol U$ senza scambi?",
+    "testo": "Per $\\boldsymbol A \\in \\R^{3\\times 3}$ i minori principali di testa ($\\boldsymbol A_{[k]}$: prime $k$ righe e colonne) sono $\\det(\\boldsymbol A_{[1]}) = 2$, $\\det(\\boldsymbol A_{[2]}) = -16$, $\\det(\\boldsymbol A) = -16$. Quali sono i pivot $u_{1,1}, u_{2,2}, u_{3,3}$ della fattorizzazione $\\boldsymbol A = \\boldsymbol L\\boldsymbol U$ senza scambi?",
     "opzioni": [
      "$2,\\ -16,\\ -16$",
      "$2,\\ -8,\\ 2$",
      "$2,\\ -14,\\ 0$",
      "$2,\\ -8,\\ 1$"
     ],
-    "spiegazione": "$u_{11} = \\det(\\boldsymbol A_{[1]})$ e $u_{kk} = \\det(\\boldsymbol A_{[k]})/\\det(\\boldsymbol A_{[k-1]})$: $-16/2 = -8$ e $-16/(-16) = 1$. Controllo: $2\\cdot(-8)\\cdot 1 = \\det(\\boldsymbol A)$."
+    "spiegazione": "$u_{1,1} = \\det(\\boldsymbol A_{[1]})$ e $u_{kk} = \\det(\\boldsymbol A_{[k]})/\\det(\\boldsymbol A_{[k-1]})$: $-16/2 = -8$ e $-16/(-16) = 1$. Controllo: $2\\cdot(-8)\\cdot 1 = \\det(\\boldsymbol A)$."
    },
    "en": {
-    "testo": "For $\\boldsymbol A \\in \\R^{3\\times 3}$ the leading principal minors ($\\boldsymbol A_{[k]}$: first $k$ rows and columns) are $\\det(\\boldsymbol A_{[1]}) = 2$, $\\det(\\boldsymbol A_{[2]}) = -16$, $\\det(\\boldsymbol A) = -16$. What are the pivots $u_{11}, u_{22}, u_{33}$ of the factorization $\\boldsymbol A = \\boldsymbol L\\boldsymbol U$ without swaps?",
+    "testo": "For $\\boldsymbol A \\in \\R^{3\\times 3}$ the leading principal minors ($\\boldsymbol A_{[k]}$: first $k$ rows and columns) are $\\det(\\boldsymbol A_{[1]}) = 2$, $\\det(\\boldsymbol A_{[2]}) = -16$, $\\det(\\boldsymbol A) = -16$. What are the pivots $u_{1,1}, u_{2,2}, u_{3,3}$ of the factorization $\\boldsymbol A = \\boldsymbol L\\boldsymbol U$ without swaps?",
     "opzioni": [
      "$2,\\ -16,\\ -16$",
      "$2,\\ -8,\\ 2$",
      "$2,\\ -14,\\ 0$",
      "$2,\\ -8,\\ 1$"
     ],
-    "spiegazione": "$u_{11} = \\det(\\boldsymbol A_{[1]})$ and $u_{kk} = \\det(\\boldsymbol A_{[k]})/\\det(\\boldsymbol A_{[k-1]})$: $-16/2 = -8$ and $-16/(-16) = 1$. Check: $2\\cdot(-8)\\cdot 1 = \\det(\\boldsymbol A)$."
+    "spiegazione": "$u_{1,1} = \\det(\\boldsymbol A_{[1]})$ and $u_{kk} = \\det(\\boldsymbol A_{[k]})/\\det(\\boldsymbol A_{[k-1]})$: $-16/2 = -8$ and $-16/(-16) = 1$. Check: $2\\cdot(-8)\\cdot 1 = \\det(\\boldsymbol A)$."
    }
   },
   {
@@ -2988,7 +2988,7 @@
      "le operazioni $R_i \\leftarrow R_i - \\ell_{ij}R_j$ con $j < i$ non cambiano i minori $\\det(\\boldsymbol A_{[k]})$",
      "gli scambi di righe non cambiano i minori $\\det(\\boldsymbol A_{[k]})$, quindi si possono sempre evitare"
     ],
-    "spiegazione": "Quelle operazioni non cambiano i minori di testa; dopo $k-1$ passi la sottomatrice di testa di ordine $k$ è triangolare, quindi $\\det(\\boldsymbol A_{[k]}) = u_{11}\\cdots u_{kk}$ e il pivot $u_{kk} = \\det(\\boldsymbol A_{[k]})/\\det(\\boldsymbol A_{[k-1]})$ è non nullo. Uno scambio, invece, può cambiare i minori di testa."
+    "spiegazione": "Quelle operazioni non cambiano i minori di testa; dopo $k-1$ passi la sottomatrice di testa di ordine $k$ è triangolare, quindi $\\det(\\boldsymbol A_{[k]}) = u_{1,1}\\cdots u_{kk}$ e il pivot $u_{kk} = \\det(\\boldsymbol A_{[k]})/\\det(\\boldsymbol A_{[k-1]})$ è non nullo. Uno scambio, invece, può cambiare i minori di testa."
    },
    "en": {
     "testo": "Let $\\boldsymbol A \\in \\R^{n\\times n}$ have all leading principal minors $\\det(\\boldsymbol A_{[k]})$ nonzero ($\\boldsymbol A_{[k]}$: first $k$ rows and columns). Which fact is essential to prove that Gaussian elimination needs no row swap?",
@@ -2998,7 +2998,7 @@
      "the operations $R_i \\leftarrow R_i - \\ell_{ij}R_j$ with $j < i$ do not change the minors $\\det(\\boldsymbol A_{[k]})$",
      "row swaps do not change the minors $\\det(\\boldsymbol A_{[k]})$, hence they can always be avoided"
     ],
-    "spiegazione": "Those operations do not change the leading minors; after $k-1$ steps the leading submatrix of order $k$ is triangular, hence $\\det(\\boldsymbol A_{[k]}) = u_{11}\\cdots u_{kk}$ and the pivot $u_{kk} = \\det(\\boldsymbol A_{[k]})/\\det(\\boldsymbol A_{[k-1]})$ is nonzero. A swap, instead, may change the leading minors."
+    "spiegazione": "Those operations do not change the leading minors; after $k-1$ steps the leading submatrix of order $k$ is triangular, hence $\\det(\\boldsymbol A_{[k]}) = u_{1,1}\\cdots u_{kk}$ and the pivot $u_{kk} = \\det(\\boldsymbol A_{[k]})/\\det(\\boldsymbol A_{[k-1]})$ is nonzero. A swap, instead, may change the leading minors."
    }
   },
   {
@@ -3078,7 +3078,7 @@
      "$\\boldsymbol L = \\begin{pmatrix} 1 & 0 \\\\ 3 & 1 \\end{pmatrix}$, $\\boldsymbol U = \\begin{pmatrix} 2 & 1 \\\\ 0 & 2 \\end{pmatrix}$",
      "$\\boldsymbol L = \\begin{pmatrix} 1 & 0 \\\\ -3 & 1 \\end{pmatrix}$, $\\boldsymbol U = \\begin{pmatrix} 2 & 1 \\\\ 0 & 2 \\end{pmatrix}$"
     ],
-    "spiegazione": "Il passo $R_2 \\leftarrow R_2 - 3R_1$ ha moltiplicatore $\\ell_{21} = 6/2 = 3$, che va in posizione $(2,1)$ di $\\boldsymbol L$ con il suo segno, e dà $u_{22} = 5 - 3\\cdot 1 = 2$. Verifica: $\\boldsymbol L\\boldsymbol U = \\boldsymbol A$."
+    "spiegazione": "Il passo $R_2 \\leftarrow R_2 - 3R_1$ ha moltiplicatore $\\ell_{2,1} = 6/2 = 3$, che va in posizione $(2,1)$ di $\\boldsymbol L$ con il suo segno, e dà $u_{2,2} = 5 - 3\\cdot 1 = 2$. Verifica: $\\boldsymbol L\\boldsymbol U = \\boldsymbol A$."
    },
    "en": {
     "testo": "The factorization $\\boldsymbol A = \\boldsymbol L\\boldsymbol U$ of $\\boldsymbol A = \\begin{pmatrix} 2 & 1 \\\\ 6 & 5 \\end{pmatrix}$ is computed by Gaussian elimination without swaps ($\\boldsymbol L$ lower triangular with ones on the diagonal). What are $\\boldsymbol L$ and $\\boldsymbol U$?",
@@ -3088,7 +3088,7 @@
      "$\\boldsymbol L = \\begin{pmatrix} 1 & 0 \\\\ 3 & 1 \\end{pmatrix}$, $\\boldsymbol U = \\begin{pmatrix} 2 & 1 \\\\ 0 & 2 \\end{pmatrix}$",
      "$\\boldsymbol L = \\begin{pmatrix} 1 & 0 \\\\ -3 & 1 \\end{pmatrix}$, $\\boldsymbol U = \\begin{pmatrix} 2 & 1 \\\\ 0 & 2 \\end{pmatrix}$"
     ],
-    "spiegazione": "The step $R_2 \\leftarrow R_2 - 3R_1$ has multiplier $\\ell_{21} = 6/2 = 3$, which goes in position $(2,1)$ of $\\boldsymbol L$ with its sign, and gives $u_{22} = 5 - 3\\cdot 1 = 2$. Check: $\\boldsymbol L\\boldsymbol U = \\boldsymbol A$."
+    "spiegazione": "The step $R_2 \\leftarrow R_2 - 3R_1$ has multiplier $\\ell_{2,1} = 6/2 = 3$, which goes in position $(2,1)$ of $\\boldsymbol L$ with its sign, and gives $u_{2,2} = 5 - 3\\cdot 1 = 2$. Check: $\\boldsymbol L\\boldsymbol U = \\boldsymbol A$."
    }
   },
   {
@@ -3345,7 +3345,7 @@
     "opzioni": [
      "sì, perché $\\det(\\boldsymbol Q) = 0 \\ge 0$",
      "sì, e anzi è anche definita positiva",
-     "no: il minore $q_{22} = -1$ è negativo",
+     "no: il minore $q_{2,2} = -1$ è negativo",
      "sì, perché $\\Delta_1 \\ge 0$ e $\\Delta_2 \\ge 0$"
     ],
     "spiegazione": "I minori di guida non bastano per la semidefinitezza: con $\\boldsymbol x = (0, 1)'$ si ha $\\boldsymbol x'\\boldsymbol Q\\,\\boldsymbol x = -1 < 0$. Gli autovalori sono $0$ e $-1$: è semidefinita negativa."
@@ -3355,7 +3355,7 @@
     "opzioni": [
      "yes, because $\\det(\\boldsymbol Q) = 0 \\ge 0$",
      "yes, and it is even positive definite",
-     "no: the minor $q_{22} = -1$ is negative",
+     "no: the minor $q_{2,2} = -1$ is negative",
      "yes, because $\\Delta_1 \\ge 0$ and $\\Delta_2 \\ge 0$"
     ],
     "spiegazione": "Leading minors are not enough for semidefiniteness: with $\\boldsymbol x = (0, 1)'$ we get $\\boldsymbol x'\\boldsymbol Q\\,\\boldsymbol x = -1 < 0$. The eigenvalues are $0$ and $-1$: it is negative semidefinite."
@@ -3401,24 +3401,24 @@
    },
    "corretta": 1,
    "it": {
-    "testo": "Sia $\\boldsymbol Q \\in \\R^{n\\times n}$ triangolare. Come si dimostra che i suoi autovalori (radici di $\\det(\\boldsymbol Q - \\lambda\\boldsymbol I) = 0$) sono gli elementi diagonali $q_{11}, \\dots, q_{nn}$?",
+    "testo": "Sia $\\boldsymbol Q \\in \\R^{n\\times n}$ triangolare. Come si dimostra che i suoi autovalori (radici di $\\det(\\boldsymbol Q - \\lambda\\boldsymbol I) = 0$) sono gli elementi diagonali $q_{1,1}, \\dots, q_{nn}$?",
     "opzioni": [
-     "con il criterio di Sylvester: i minori di guida sono $q_{11}$, $q_{11}q_{22}$, $\\dots$",
+     "con il criterio di Sylvester: i minori di guida sono $q_{1,1}$, $q_{1,1}q_{2,2}$, $\\dots$",
      "$\\boldsymbol Q - \\lambda\\boldsymbol I$ è triangolare, quindi $\\det(\\boldsymbol Q - \\lambda\\boldsymbol I) = \\prod_i (q_{ii} - \\lambda)$",
      "$\\operatorname{tr}(\\boldsymbol Q) = \\sum_i \\lambda_i$, quindi ogni $q_{ii}$ è uno degli autovalori $\\lambda_i$",
      "$\\det(\\boldsymbol Q) = \\prod_i \\lambda_i$, quindi ogni $q_{ii}$ è uno degli autovalori $\\lambda_i$"
     ],
-    "spiegazione": "Il determinante di una matrice triangolare è il prodotto della diagonale: l'equazione caratteristica è $\\prod_i (q_{ii} - \\lambda) = 0$, con radici $q_{11}, \\dots, q_{nn}$. Traccia e determinante da soli non individuano gli autovalori."
+    "spiegazione": "Il determinante di una matrice triangolare è il prodotto della diagonale: l'equazione caratteristica è $\\prod_i (q_{ii} - \\lambda) = 0$, con radici $q_{1,1}, \\dots, q_{nn}$. Traccia e determinante da soli non individuano gli autovalori."
    },
    "en": {
-    "testo": "Let $\\boldsymbol Q \\in \\R^{n\\times n}$ be triangular. How is it proved that its eigenvalues (roots of $\\det(\\boldsymbol Q - \\lambda\\boldsymbol I) = 0$) are the diagonal entries $q_{11}, \\dots, q_{nn}$?",
+    "testo": "Let $\\boldsymbol Q \\in \\R^{n\\times n}$ be triangular. How is it proved that its eigenvalues (roots of $\\det(\\boldsymbol Q - \\lambda\\boldsymbol I) = 0$) are the diagonal entries $q_{1,1}, \\dots, q_{nn}$?",
     "opzioni": [
-     "by Sylvester's criterion: the leading minors are $q_{11}$, $q_{11}q_{22}$, $\\dots$",
+     "by Sylvester's criterion: the leading minors are $q_{1,1}$, $q_{1,1}q_{2,2}$, $\\dots$",
      "$\\boldsymbol Q - \\lambda\\boldsymbol I$ is triangular, hence $\\det(\\boldsymbol Q - \\lambda\\boldsymbol I) = \\prod_i (q_{ii} - \\lambda)$",
      "$\\operatorname{tr}(\\boldsymbol Q) = \\sum_i \\lambda_i$, hence each $q_{ii}$ is one of the eigenvalues $\\lambda_i$",
      "$\\det(\\boldsymbol Q) = \\prod_i \\lambda_i$, hence each $q_{ii}$ is one of the eigenvalues $\\lambda_i$"
     ],
-    "spiegazione": "The determinant of a triangular matrix is the product of its diagonal: the characteristic equation is $\\prod_i (q_{ii} - \\lambda) = 0$, with roots $q_{11}, \\dots, q_{nn}$. Trace and determinant alone do not determine the eigenvalues."
+    "spiegazione": "The determinant of a triangular matrix is the product of its diagonal: the characteristic equation is $\\prod_i (q_{ii} - \\lambda) = 0$, with roots $q_{1,1}, \\dots, q_{nn}$. Trace and determinant alone do not determine the eigenvalues."
    }
   },
   {
@@ -3498,7 +3498,7 @@
      "$6$",
      "$7$"
     ],
-    "spiegazione": "Uno per ogni insieme non vuoto di indici in $\\{1, 2, 3\\}$: $3$ di ordine $1$ ($q_{11}, q_{22}, q_{33}$), $3$ di ordine $2$ e $1$ di ordine $3$, in tutto $2^3 - 1 = 7$. I minori principali di guida sono solo $3$."
+    "spiegazione": "Uno per ogni insieme non vuoto di indici in $\\{1, 2, 3\\}$: $3$ di ordine $1$ ($q_{1,1}, q_{2,2}, q_{3,3}$), $3$ di ordine $2$ e $1$ di ordine $3$, in tutto $2^3 - 1 = 7$. I minori principali di guida sono solo $3$."
    },
    "en": {
     "testo": "A principal minor of $\\boldsymbol Q \\in \\R^{n\\times n}$ is the determinant of the submatrix keeping the rows and columns with the same indices $i_1 < \\dots < i_k$ ($k \\ge 1$). How many principal minors does a matrix $\\boldsymbol Q \\in \\R^{3\\times 3}$ have?",
@@ -3508,7 +3508,7 @@
      "$6$",
      "$7$"
     ],
-    "spiegazione": "One for every nonempty set of indices in $\\{1, 2, 3\\}$: $3$ of order $1$ ($q_{11}, q_{22}, q_{33}$), $3$ of order $2$ and $1$ of order $3$, $2^3 - 1 = 7$ in total. The leading principal minors are only $3$."
+    "spiegazione": "One for every nonempty set of indices in $\\{1, 2, 3\\}$: $3$ of order $1$ ($q_{1,1}, q_{2,2}, q_{3,3}$), $3$ of order $2$ and $1$ of order $3$, $2^3 - 1 = 7$ in total. The leading principal minors are only $3$."
    }
   },
   {
@@ -7991,7 +7991,7 @@
    },
    "corretta": 0,
    "it": {
-    "testo": "L'elemento $a_{ij}$ di una matrice sta nella riga $i$ e nella colonna $j$. Per $\\boldsymbol A = \\begin{pmatrix} 1 & 2 & 3 \\\\ 4 & 5 & 6 \\end{pmatrix}$, quanto vale $a_{23}$?",
+    "testo": "L'elemento $a_{ij}$ di una matrice sta nella riga $i$ e nella colonna $j$. Per $\\boldsymbol A = \\begin{pmatrix} 1 & 2 & 3 \\\\ 4 & 5 & 6 \\end{pmatrix}$, quanto vale $a_{2,3}$?",
     "opzioni": [
      "$6$",
      "$5$",
@@ -8001,7 +8001,7 @@
     "spiegazione": "Riga $2$, colonna $3$."
    },
    "en": {
-    "testo": "The entry $a_{ij}$ of a matrix lies in row $i$ and column $j$. For $\\boldsymbol A = \\begin{pmatrix} 1 & 2 & 3 \\\\ 4 & 5 & 6 \\end{pmatrix}$, what is $a_{23}$?",
+    "testo": "The entry $a_{ij}$ of a matrix lies in row $i$ and column $j$. For $\\boldsymbol A = \\begin{pmatrix} 1 & 2 & 3 \\\\ 4 & 5 & 6 \\end{pmatrix}$, what is $a_{2,3}$?",
     "opzioni": [
      "$6$",
      "$5$",
@@ -8051,7 +8051,7 @@
    },
    "corretta": 0,
    "it": {
-    "testo": "Per $\\boldsymbol A \\in \\R^{3 \\times 3}$, quali dimensioni ha la sottomatrice complementare $\\boldsymbol A_{12}$?",
+    "testo": "Per $\\boldsymbol A \\in \\R^{3 \\times 3}$, quali dimensioni ha la sottomatrice complementare $\\boldsymbol A_{1,2}$?",
     "opzioni": [
      "$2 \\times 2$",
      "$3 \\times 2$",
@@ -8061,7 +8061,7 @@
     "spiegazione": "Si eliminano la riga $1$ e la colonna $2$."
    },
    "en": {
-    "testo": "For $\\boldsymbol A \\in \\R^{3 \\times 3}$, what size is the complementary submatrix $\\boldsymbol A_{12}$?",
+    "testo": "For $\\boldsymbol A \\in \\R^{3 \\times 3}$, what size is the complementary submatrix $\\boldsymbol A_{1,2}$?",
     "opzioni": [
      "$2 \\times 2$",
      "$3 \\times 2$",
@@ -8081,7 +8081,7 @@
    },
    "corretta": 1,
    "it": {
-    "testo": "Per $\\boldsymbol A = \\begin{pmatrix} 1 & 2 & 3 \\\\ 4 & 5 & 6 \\\\ 7 & 8 & 9 \\end{pmatrix}$, qual è $\\boldsymbol A_{22}$ (senza riga $2$ e colonna $2$)?",
+    "testo": "Per $\\boldsymbol A = \\begin{pmatrix} 1 & 2 & 3 \\\\ 4 & 5 & 6 \\\\ 7 & 8 & 9 \\end{pmatrix}$, qual è $\\boldsymbol A_{2,2}$ (senza riga $2$ e colonna $2$)?",
     "opzioni": [
      "$\\begin{pmatrix} 4 & 6 \\\\ 7 & 9 \\end{pmatrix}$",
      "$\\begin{pmatrix} 1 & 3 \\\\ 7 & 9 \\end{pmatrix}$",
@@ -8091,7 +8091,7 @@
     "spiegazione": "Restano le righe $1, 3$ e le colonne $1, 3$."
    },
    "en": {
-    "testo": "For $\\boldsymbol A = \\begin{pmatrix} 1 & 2 & 3 \\\\ 4 & 5 & 6 \\\\ 7 & 8 & 9 \\end{pmatrix}$, what is $\\boldsymbol A_{22}$ (without row $2$ and column $2$)?",
+    "testo": "For $\\boldsymbol A = \\begin{pmatrix} 1 & 2 & 3 \\\\ 4 & 5 & 6 \\\\ 7 & 8 & 9 \\end{pmatrix}$, what is $\\boldsymbol A_{2,2}$ (without row $2$ and column $2$)?",
     "opzioni": [
      "$\\begin{pmatrix} 4 & 6 \\\\ 7 & 9 \\end{pmatrix}$",
      "$\\begin{pmatrix} 1 & 3 \\\\ 7 & 9 \\end{pmatrix}$",
@@ -9375,7 +9375,7 @@
     "opzioni": [
      "Non è simmetrica",
      "Ha elementi negativi",
-     "Il primo pivot $a_{11}$ è nullo",
+     "Il primo pivot $a_{1,1}$ è nullo",
      "Il determinante è nullo"
     ],
     "spiegazione": "Serve scambiare le righe: si usa $\\boldsymbol P\\boldsymbol A = \\boldsymbol L\\boldsymbol U$."
@@ -9385,7 +9385,7 @@
     "opzioni": [
      "It is not symmetric",
      "It has negative entries",
-     "The first pivot $a_{11}$ is zero",
+     "The first pivot $a_{1,1}$ is zero",
      "The determinant is zero"
     ],
     "spiegazione": "Rows must be swapped: $\\boldsymbol P\\boldsymbol A = \\boldsymbol L\\boldsymbol U$ is used."
@@ -14418,7 +14418,7 @@
      "$\\sqrt 6$",
      "$2$"
     ],
-    "spiegazione": "$\\boldsymbol Q\\boldsymbol p = (1, -1)'$ e $\\boldsymbol p'\\boldsymbol Q\\boldsymbol p = 1 + 1 = 2$, quindi $\\sqrt 2$. $\\sqrt 6$ ignora i segni dei termini misti $q_{12}\\,p_1 p_2 = -1$."
+    "spiegazione": "$\\boldsymbol Q\\boldsymbol p = (1, -1)'$ e $\\boldsymbol p'\\boldsymbol Q\\boldsymbol p = 1 + 1 = 2$, quindi $\\sqrt 2$. $\\sqrt 6$ ignora i segni dei termini misti $q_{1,2}\\,p_1 p_2 = -1$."
    },
    "en": {
     "testo": "The generalized $\\ell_2$ norm is $\\|\\boldsymbol p\\|_{\\boldsymbol Q} = \\sqrt{\\boldsymbol p'\\boldsymbol Q\\boldsymbol p}$. With $\\boldsymbol Q = \\begin{pmatrix} 2 & 1 \\\\ 1 & 2 \\end{pmatrix}$ (symmetric positive definite) and $\\boldsymbol p = (1, -1)'$, what is $\\|\\boldsymbol p\\|_{\\boldsymbol Q}$?",
@@ -14428,7 +14428,7 @@
      "$\\sqrt 6$",
      "$2$"
     ],
-    "spiegazione": "$\\boldsymbol Q\\boldsymbol p = (1, -1)'$ and $\\boldsymbol p'\\boldsymbol Q\\boldsymbol p = 1 + 1 = 2$, hence $\\sqrt 2$. $\\sqrt 6$ ignores the signs of the mixed terms $q_{12}\\,p_1 p_2 = -1$."
+    "spiegazione": "$\\boldsymbol Q\\boldsymbol p = (1, -1)'$ and $\\boldsymbol p'\\boldsymbol Q\\boldsymbol p = 1 + 1 = 2$, hence $\\sqrt 2$. $\\sqrt 6$ ignores the signs of the mixed terms $q_{1,2}\\,p_1 p_2 = -1$."
    }
   },
   {
@@ -14898,7 +14898,7 @@
      "$(\\frac52,\\, 2)'$",
      "$(2,\\, \\frac32)'$"
     ],
-    "spiegazione": "All'indietro: $x_2 = \\frac63 = 2$, poi $2x_1 + 2 = 5$, cioè $x_1 = \\frac32$. $(\\frac52, 2)'$ dimentica il termine $u_{12}\\,x_2$."
+    "spiegazione": "All'indietro: $x_2 = \\frac63 = 2$, poi $2x_1 + 2 = 5$, cioè $x_1 = \\frac32$. $(\\frac52, 2)'$ dimentica il termine $u_{1,2}\\,x_2$."
    },
    "en": {
     "testo": "LU method: once $\\boldsymbol y$ is known from $\\boldsymbol L\\boldsymbol y = \\boldsymbol b$, one solves $\\boldsymbol U\\boldsymbol x = \\boldsymbol y$. With $\\boldsymbol U = \\begin{pmatrix} 2 & 1 \\\\ 0 & 3 \\end{pmatrix}$ and $\\boldsymbol y = (5, 6)'$, what is $\\boldsymbol x$?",
@@ -14908,7 +14908,7 @@
      "$(\\frac52,\\, 2)'$",
      "$(2,\\, \\frac32)'$"
     ],
-    "spiegazione": "Backward: $x_2 = \\frac63 = 2$, then $2x_1 + 2 = 5$, i.e. $x_1 = \\frac32$. $(\\frac52, 2)'$ forgets the term $u_{12}\\,x_2$."
+    "spiegazione": "Backward: $x_2 = \\frac63 = 2$, then $2x_1 + 2 = 5$, i.e. $x_1 = \\frac32$. $(\\frac52, 2)'$ forgets the term $u_{1,2}\\,x_2$."
    }
   },
   {
@@ -15131,24 +15131,24 @@
    },
    "corretta": 3,
    "it": {
-    "testo": "$\\boldsymbol A_{ij}$ è la sottomatrice complementare: $\\boldsymbol A$ senza la riga $i$ e la colonna $j$. Per $\\boldsymbol A = \\begin{pmatrix} 2 & -1 & 0 \\\\ 3 & 4 & 1 \\\\ 5 & 0 & 6 \\end{pmatrix}$, quanto vale $\\det(\\boldsymbol A_{31})$?",
+    "testo": "$\\boldsymbol A_{ij}$ è la sottomatrice complementare: $\\boldsymbol A$ senza la riga $i$ e la colonna $j$. Per $\\boldsymbol A = \\begin{pmatrix} 2 & -1 & 0 \\\\ 3 & 4 & 1 \\\\ 5 & 0 & 6 \\end{pmatrix}$, quanto vale $\\det(\\boldsymbol A_{3,1})$?",
     "opzioni": [
      "$-20$",
      "$11$",
      "$1$",
      "$-1$"
     ],
-    "spiegazione": "Togliendo la riga $3$ e la colonna $1$ resta $\\begin{pmatrix} -1 & 0 \\\\ 4 & 1 \\end{pmatrix}$, con determinante $-1$. $-20$ è $\\det(\\boldsymbol A_{13})$ (indici scambiati), $11$ è $\\det(\\boldsymbol A_{33})$."
+    "spiegazione": "Togliendo la riga $3$ e la colonna $1$ resta $\\begin{pmatrix} -1 & 0 \\\\ 4 & 1 \\end{pmatrix}$, con determinante $-1$. $-20$ è $\\det(\\boldsymbol A_{1,3})$ (indici scambiati), $11$ è $\\det(\\boldsymbol A_{3,3})$."
    },
    "en": {
-    "testo": "$\\boldsymbol A_{ij}$ is the complementary submatrix: $\\boldsymbol A$ without row $i$ and column $j$. For $\\boldsymbol A = \\begin{pmatrix} 2 & -1 & 0 \\\\ 3 & 4 & 1 \\\\ 5 & 0 & 6 \\end{pmatrix}$, what is $\\det(\\boldsymbol A_{31})$?",
+    "testo": "$\\boldsymbol A_{ij}$ is the complementary submatrix: $\\boldsymbol A$ without row $i$ and column $j$. For $\\boldsymbol A = \\begin{pmatrix} 2 & -1 & 0 \\\\ 3 & 4 & 1 \\\\ 5 & 0 & 6 \\end{pmatrix}$, what is $\\det(\\boldsymbol A_{3,1})$?",
     "opzioni": [
      "$-20$",
      "$11$",
      "$1$",
      "$-1$"
     ],
-    "spiegazione": "Removing row $3$ and column $1$ leaves $\\begin{pmatrix} -1 & 0 \\\\ 4 & 1 \\end{pmatrix}$, with determinant $-1$. $-20$ is $\\det(\\boldsymbol A_{13})$ (indices swapped), $11$ is $\\det(\\boldsymbol A_{33})$."
+    "spiegazione": "Removing row $3$ and column $1$ leaves $\\begin{pmatrix} -1 & 0 \\\\ 4 & 1 \\end{pmatrix}$, with determinant $-1$. $-20$ is $\\det(\\boldsymbol A_{1,3})$ (indices swapped), $11$ is $\\det(\\boldsymbol A_{3,3})$."
    }
   },
   {
@@ -15588,7 +15588,7 @@
      "Si sostituisce $R_3$ con $R_3 - R_2$",
      "Si scambiano $R_2$ e $R_3$"
     ],
-    "spiegazione": "Il pivot $a_{22}$ è nullo ma $a_{32} = 5 \\neq 0$: lo scambio $R_2 \\leftrightarrow R_3$ dà già una matrice triangolare. La matrice non è singolare (il determinante è $-20$)."
+    "spiegazione": "Il pivot $a_{2,2}$ è nullo ma $a_{3,2} = 5 \\neq 0$: lo scambio $R_2 \\leftrightarrow R_3$ dà già una matrice triangolare. La matrice non è singolare (il determinante è $-20$)."
    },
    "en": {
     "testo": "After the first step of Gaussian elimination on a $3 \\times 3$ matrix one has $\\begin{pmatrix} 1 & 2 & 3 \\\\ 0 & 0 & 4 \\\\ 0 & 5 & 6 \\end{pmatrix}$ ($R_i$: row $i$). What is done at the second step?",
@@ -15598,7 +15598,7 @@
      "$R_3$ is replaced by $R_3 - R_2$",
      "Rows $R_2$ and $R_3$ are swapped"
     ],
-    "spiegazione": "The pivot $a_{22}$ is zero but $a_{32} = 5 \\neq 0$: the swap $R_2 \\leftrightarrow R_3$ already gives a triangular matrix. The matrix is not singular (its determinant is $-20$)."
+    "spiegazione": "The pivot $a_{2,2}$ is zero but $a_{3,2} = 5 \\neq 0$: the swap $R_2 \\leftrightarrow R_3$ already gives a triangular matrix. The matrix is not singular (its determinant is $-20$)."
    }
   },
   {

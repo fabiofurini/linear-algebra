@@ -291,7 +291,7 @@ title: "Norms"
 
     3. Triangle inequality: \(\sqrt{11} \approx 3.317 \le \sqrt{5} + \sqrt{2} \approx 2.236 + 1.414 = 3.650\).
 
-        Generalized Cauchy–Schwarz inequality: \({\boldsymbol p}' \, {\boldsymbol Q} \, {\boldsymbol w} = q_{12} = 2\), and
+        Generalized Cauchy–Schwarz inequality: \({\boldsymbol p}' \, {\boldsymbol Q} \, {\boldsymbol w} = q_{1,2} = 2\), and
 
         $$
         |{\boldsymbol p}' \, {\boldsymbol Q} \, {\boldsymbol w}| = 2 \le \sqrt{5} \, \sqrt{2} = \sqrt{10} \approx 3.162
